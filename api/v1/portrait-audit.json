@@ -1,22 +1,22 @@
 {
-  "date": "2026-11-26",
-  "version": "2.9.4",
-  "scope": "Presence and structural validation of portrait/main-motif metadata, not full independent historical verification of previous entries.",
+  "date": "2026-11-28",
+  "version": "2.9.5",
+  "scope": "Coverage and structural validation; researched new entries with source links. Not exhaustive verification of all prior entries or all figures.",
   "before": {
-    "total": 738,
-    "withContext": 266,
-    "pending": 472,
-    "completeCountries": 45
-  },
-  "after": {
     "total": 738,
     "withContext": 354,
     "pending": 384,
-    "named": 259,
-    "completeCountries": 56,
-    "countriesWithContext": 65
+    "completeCountries": 56
   },
-  "added": 88,
+  "after": {
+    "total": 738,
+    "withContext": 405,
+    "pending": 333,
+    "named": 304,
+    "completeCountries": 64,
+    "countriesWithContext": 71
+  },
+  "added": 51,
   "invalidRecords": [],
   "countries": [
     {
@@ -185,17 +185,10 @@
       "name": "Turquía",
       "nameEn": "Turkey",
       "total": 6,
-      "before": 0,
+      "before": 6,
       "after": 6,
       "missing": [],
-      "added": [
-        "tr-5",
-        "tr-10",
-        "tr-20",
-        "tr-50",
-        "tr-100",
-        "tr-200"
-      ]
+      "added": []
     },
     {
       "id": "jp",
@@ -212,17 +205,10 @@
       "name": "China",
       "nameEn": "China",
       "total": 6,
-      "before": 0,
+      "before": 6,
       "after": 6,
       "missing": [],
-      "added": [
-        "cn-1",
-        "cn-5",
-        "cn-10",
-        "cn-20",
-        "cn-50",
-        "cn-100"
-      ]
+      "added": []
     },
     {
       "id": "kr",
@@ -239,17 +225,10 @@
       "name": "India",
       "nameEn": "India",
       "total": 6,
-      "before": 0,
+      "before": 6,
       "after": 6,
       "missing": [],
-      "added": [
-        "in-10",
-        "in-20",
-        "in-50",
-        "in-100",
-        "in-200",
-        "in-500"
-      ]
+      "added": []
     },
     {
       "id": "th",
@@ -286,18 +265,10 @@
       "name": "Indonesia",
       "nameEn": "Indonesia",
       "total": 7,
-      "before": 0,
+      "before": 7,
       "after": 7,
       "missing": [],
-      "added": [
-        "id-1000",
-        "id-2000",
-        "id-5000",
-        "id-10000",
-        "id-20000",
-        "id-50000",
-        "id-100000"
-      ]
+      "added": []
     },
     {
       "id": "ph",
@@ -340,36 +311,20 @@
       "name": "Vietnam",
       "nameEn": "Vietnam",
       "total": 9,
-      "before": 0,
+      "before": 9,
       "after": 9,
       "missing": [],
-      "added": [
-        "vn-1000",
-        "vn-2000",
-        "vn-5000",
-        "vn-10000",
-        "vn-20000",
-        "vn-50000",
-        "vn-100000",
-        "vn-200000",
-        "vn-500000"
-      ]
+      "added": []
     },
     {
       "id": "au",
       "name": "Australia",
       "nameEn": "Australia",
       "total": 5,
-      "before": 0,
+      "before": 5,
       "after": 5,
       "missing": [],
-      "added": [
-        "au-5",
-        "au-10",
-        "au-20",
-        "au-50",
-        "au-100"
-      ]
+      "added": []
     },
     {
       "id": "nz",
@@ -463,50 +418,18 @@
       "nameEn": "Romania",
       "total": 8,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "ro-1",
-          "value": 1,
-          "source": "https://muzeu.bnr.ro/uploads/2023-6annualreport_documentpdf_545_1733477750.pdf"
-        },
-        {
-          "id": "ro-5",
-          "value": 5,
-          "source": "https://muzeu.bnr.ro/uploads/2023-6annualreport_documentpdf_545_1733477750.pdf"
-        },
-        {
-          "id": "ro-10",
-          "value": 10,
-          "source": "https://muzeu.bnr.ro/uploads/2023-6annualreport_documentpdf_545_1733477750.pdf"
-        },
-        {
-          "id": "ro-20",
-          "value": 20,
-          "source": "https://muzeu.bnr.ro/uploads/2023-6annualreport_documentpdf_545_1733477750.pdf"
-        },
-        {
-          "id": "ro-50",
-          "value": 50,
-          "source": "https://muzeu.bnr.ro/uploads/2023-6annualreport_documentpdf_545_1733477750.pdf"
-        },
-        {
-          "id": "ro-100",
-          "value": 100,
-          "source": "https://muzeu.bnr.ro/uploads/2023-6annualreport_documentpdf_545_1733477750.pdf"
-        },
-        {
-          "id": "ro-200",
-          "value": 200,
-          "source": "https://muzeu.bnr.ro/uploads/2023-6annualreport_documentpdf_545_1733477750.pdf"
-        },
-        {
-          "id": "ro-500",
-          "value": 500,
-          "source": "https://muzeu.bnr.ro/uploads/2023-6annualreport_documentpdf_545_1733477750.pdf"
-        }
-      ],
-      "added": []
+      "after": 8,
+      "missing": [],
+      "added": [
+        "ro-1",
+        "ro-5",
+        "ro-10",
+        "ro-20",
+        "ro-50",
+        "ro-100",
+        "ro-200",
+        "ro-500"
+      ]
     },
     {
       "id": "dk",
@@ -665,18 +588,10 @@
       "name": "Mauricio",
       "nameEn": "Mauritius",
       "total": 7,
-      "before": 0,
+      "before": 7,
       "after": 7,
       "missing": [],
-      "added": [
-        "mu-25",
-        "mu-50",
-        "mu-100",
-        "mu-200",
-        "mu-500",
-        "mu-1000",
-        "mu-2000"
-      ]
+      "added": []
     },
     {
       "id": "sc",
@@ -730,35 +645,15 @@
       "nameEn": "Namibia",
       "total": 5,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "na-10",
-          "value": 10,
-          "source": "https://www.bon.com.na/Sand-Dune-Namibia-Website/Namibia/default.html"
-        },
-        {
-          "id": "na-20",
-          "value": 20,
-          "source": "https://www.bon.com.na/Sand-Dune-Namibia-Website/Namibia/default.html"
-        },
-        {
-          "id": "na-50",
-          "value": 50,
-          "source": "https://www.bon.com.na/Sand-Dune-Namibia-Website/Namibia/default.html"
-        },
-        {
-          "id": "na-100",
-          "value": 100,
-          "source": "https://www.bon.com.na/Sand-Dune-Namibia-Website/Namibia/default.html"
-        },
-        {
-          "id": "na-200",
-          "value": 200,
-          "source": "https://www.bon.com.na/Sand-Dune-Namibia-Website/Namibia/default.html"
-        }
-      ],
-      "added": []
+      "after": 5,
+      "missing": [],
+      "added": [
+        "na-10",
+        "na-20",
+        "na-50",
+        "na-100",
+        "na-200"
+      ]
     },
     {
       "id": "ke",
@@ -925,45 +820,17 @@
       "nameEn": "Guatemala",
       "total": 8,
       "before": 1,
-      "after": 1,
-      "missing": [
-        {
-          "id": "gt-1",
-          "value": 1,
-          "source": "https://banguat.gob.gt/page/catalogos-de-billetes-de-actual-circulacion"
-        },
-        {
-          "id": "gt-5",
-          "value": 5,
-          "source": "https://banguat.gob.gt/page/catalogos-de-billetes-de-actual-circulacion"
-        },
-        {
-          "id": "gt-10",
-          "value": 10,
-          "source": "https://banguat.gob.gt/page/catalogos-de-billetes-de-actual-circulacion"
-        },
-        {
-          "id": "gt-20",
-          "value": 20,
-          "source": "https://banguat.gob.gt/page/catalogos-de-billetes-de-actual-circulacion"
-        },
-        {
-          "id": "gt-50",
-          "value": 50,
-          "source": "https://banguat.gob.gt/page/catalogos-de-billetes-de-actual-circulacion"
-        },
-        {
-          "id": "gt-100",
-          "value": 100,
-          "source": "https://banguat.gob.gt/page/catalogos-de-billetes-de-actual-circulacion"
-        },
-        {
-          "id": "gt-200",
-          "value": 200,
-          "source": "https://banguat.gob.gt/page/catalogos-de-billetes-de-actual-circulacion"
-        }
-      ],
-      "added": []
+      "after": 8,
+      "missing": [],
+      "added": [
+        "gt-1",
+        "gt-5",
+        "gt-10",
+        "gt-20",
+        "gt-50",
+        "gt-100",
+        "gt-200"
+      ]
     },
     {
       "id": "cr",
@@ -981,40 +848,16 @@
       "nameEn": "Uruguay",
       "total": 7,
       "before": 1,
-      "after": 1,
-      "missing": [
-        {
-          "id": "uy-20",
-          "value": 20,
-          "source": "https://subsitio.bcu.gub.uy/billetes/"
-        },
-        {
-          "id": "uy-50",
-          "value": 50,
-          "source": "https://subsitio.bcu.gub.uy/billetes/"
-        },
-        {
-          "id": "uy-100",
-          "value": 100,
-          "source": "https://subsitio.bcu.gub.uy/billetes/"
-        },
-        {
-          "id": "uy-200",
-          "value": 200,
-          "source": "https://subsitio.bcu.gub.uy/billetes/"
-        },
-        {
-          "id": "uy-500",
-          "value": 500,
-          "source": "https://subsitio.bcu.gub.uy/billetes/"
-        },
-        {
-          "id": "uy-1000",
-          "value": 1000,
-          "source": "https://subsitio.bcu.gub.uy/billetes/"
-        }
-      ],
-      "added": []
+      "after": 7,
+      "missing": [],
+      "added": [
+        "uy-20",
+        "uy-50",
+        "uy-100",
+        "uy-200",
+        "uy-500",
+        "uy-1000"
+      ]
     },
     {
       "id": "py",
@@ -1062,17 +905,10 @@
       "name": "Jamaica",
       "nameEn": "Jamaica",
       "total": 6,
-      "before": 0,
+      "before": 6,
       "after": 6,
       "missing": [],
-      "added": [
-        "jm-50",
-        "jm-100",
-        "jm-500",
-        "jm-1000",
-        "jm-2000",
-        "jm-5000"
-      ]
+      "added": []
     },
     {
       "id": "al",
@@ -1192,40 +1028,16 @@
       "nameEn": "Georgia",
       "total": 6,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "ge-5",
-          "value": 5,
-          "source": "https://nbg.gov.ge/en/georgian-money/banknotes"
-        },
-        {
-          "id": "ge-10",
-          "value": 10,
-          "source": "https://nbg.gov.ge/en/georgian-money/banknotes"
-        },
-        {
-          "id": "ge-20",
-          "value": 20,
-          "source": "https://nbg.gov.ge/en/georgian-money/banknotes"
-        },
-        {
-          "id": "ge-50",
-          "value": 50,
-          "source": "https://nbg.gov.ge/en/georgian-money/banknotes"
-        },
-        {
-          "id": "ge-100",
-          "value": 100,
-          "source": "https://nbg.gov.ge/en/georgian-money/banknotes"
-        },
-        {
-          "id": "ge-200",
-          "value": 200,
-          "source": "https://nbg.gov.ge/en/georgian-money/banknotes"
-        }
-      ],
-      "added": []
+      "after": 6,
+      "missing": [],
+      "added": [
+        "ge-5",
+        "ge-10",
+        "ge-20",
+        "ge-50",
+        "ge-100",
+        "ge-200"
+      ]
     },
     {
       "id": "am",
@@ -1436,7 +1248,7 @@
       "name": "Nigeria",
       "nameEn": "Nigeria",
       "total": 8,
-      "before": 0,
+      "before": 7,
       "after": 7,
       "missing": [
         {
@@ -1445,15 +1257,7 @@
           "source": "https://www.cbn.gov.ng/currency/legaltender.html"
         }
       ],
-      "added": [
-        "ng-5",
-        "ng-10",
-        "ng-20",
-        "ng-50",
-        "ng-100",
-        "ng-500",
-        "ng-1000"
-      ]
+      "added": []
     },
     {
       "id": "et",
@@ -1726,17 +1530,10 @@
       "name": "Trinidad y Tobago",
       "nameEn": "Trinidad and Tobago",
       "total": 6,
-      "before": 0,
+      "before": 6,
       "after": 6,
       "missing": [],
-      "added": [
-        "tt-1",
-        "tt-5",
-        "tt-10",
-        "tt-20",
-        "tt-50",
-        "tt-100"
-      ]
+      "added": []
     },
     {
       "id": "bs",
@@ -1795,40 +1592,16 @@
       "nameEn": "Barbados",
       "total": 6,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "bb-2",
-          "value": 2,
-          "source": "https://www.centralbank.org.bb/banknotes/2022-series-1"
-        },
-        {
-          "id": "bb-5",
-          "value": 5,
-          "source": "https://www.centralbank.org.bb/banknotes/2022-series-1"
-        },
-        {
-          "id": "bb-10",
-          "value": 10,
-          "source": "https://www.centralbank.org.bb/banknotes/2022-series-1"
-        },
-        {
-          "id": "bb-20",
-          "value": 20,
-          "source": "https://www.centralbank.org.bb/banknotes/2022-series-1"
-        },
-        {
-          "id": "bb-50",
-          "value": 50,
-          "source": "https://www.centralbank.org.bb/banknotes/2022-series-1"
-        },
-        {
-          "id": "bb-100",
-          "value": 100,
-          "source": "https://www.centralbank.org.bb/banknotes/2022-series-1"
-        }
-      ],
-      "added": []
+      "after": 6,
+      "missing": [],
+      "added": [
+        "bb-2",
+        "bb-5",
+        "bb-10",
+        "bb-20",
+        "bb-50",
+        "bb-100"
+      ]
     },
     {
       "id": "bz",
@@ -2019,19 +1792,10 @@
       "name": "Pakistán",
       "nameEn": "Pakistan",
       "total": 8,
-      "before": 0,
+      "before": 8,
       "after": 8,
       "missing": [],
-      "added": [
-        "pk-10",
-        "pk-20",
-        "pk-50",
-        "pk-75",
-        "pk-100",
-        "pk-500",
-        "pk-1000",
-        "pk-5000"
-      ]
+      "added": []
     },
     {
       "id": "bt",
@@ -2182,40 +1946,16 @@
       "nameEn": "Kuwait",
       "total": 6,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "kw-0.25",
-          "value": 0.25,
-          "source": "https://www.cbk.gov.kw/en/banknotes-and-coins/banknotes/sixth-issue/quarter-kd-note"
-        },
-        {
-          "id": "kw-0.5",
-          "value": 0.5,
-          "source": "https://www.cbk.gov.kw/en/banknotes-and-coins/banknotes/sixth-issue/half-kd-note"
-        },
-        {
-          "id": "kw-1",
-          "value": 1,
-          "source": "https://www.cbk.gov.kw/en/banknotes-and-coins/banknotes/sixth-issue/one-kd-note"
-        },
-        {
-          "id": "kw-5",
-          "value": 5,
-          "source": "https://www.cbk.gov.kw/en/banknotes-and-coins/banknotes/sixth-issue/five-kd-note"
-        },
-        {
-          "id": "kw-10",
-          "value": 10,
-          "source": "https://www.cbk.gov.kw/en/banknotes-and-coins/banknotes/sixth-issue/ten-kd-note"
-        },
-        {
-          "id": "kw-20",
-          "value": 20,
-          "source": "https://www.cbk.gov.kw/en/banknotes-and-coins/banknotes/sixth-issue/twenty-kd-note"
-        }
-      ],
-      "added": []
+      "after": 6,
+      "missing": [],
+      "added": [
+        "kw-0.25",
+        "kw-0.5",
+        "kw-1",
+        "kw-5",
+        "kw-10",
+        "kw-20"
+      ]
     },
     {
       "id": "bh",
@@ -2258,16 +1998,10 @@
       "name": "Jordania",
       "nameEn": "Jordan",
       "total": 5,
-      "before": 0,
+      "before": 5,
       "after": 5,
       "missing": [],
-      "added": [
-        "jo-1",
-        "jo-5",
-        "jo-10",
-        "jo-20",
-        "jo-50"
-      ]
+      "added": []
     },
     {
       "id": "iq",
@@ -2531,7 +2265,7 @@
       "name": "Senegal",
       "nameEn": "Senegal",
       "total": 5,
-      "before": 0,
+      "before": 2,
       "after": 2,
       "missing": [
         {
@@ -2550,17 +2284,14 @@
           "source": "https://www.bceao.int/fr/content/billets-et-pieces"
         }
       ],
-      "added": [
-        "sn-2000",
-        "sn-10000"
-      ]
+      "added": []
     },
     {
       "id": "ci",
       "name": "Costa de Marfil",
       "nameEn": "Côte d’Ivoire",
       "total": 5,
-      "before": 0,
+      "before": 2,
       "after": 2,
       "missing": [
         {
@@ -2579,17 +2310,14 @@
           "source": "https://www.bceao.int/fr/content/billets-et-pieces"
         }
       ],
-      "added": [
-        "ci-2000",
-        "ci-10000"
-      ]
+      "added": []
     },
     {
       "id": "bj",
       "name": "Benín",
       "nameEn": "Benin",
       "total": 5,
-      "before": 0,
+      "before": 2,
       "after": 2,
       "missing": [
         {
@@ -2608,17 +2336,14 @@
           "source": "https://www.bceao.int/fr/content/billets-et-pieces"
         }
       ],
-      "added": [
-        "bj-2000",
-        "bj-10000"
-      ]
+      "added": []
     },
     {
       "id": "tg",
       "name": "Togo",
       "nameEn": "Togo",
       "total": 5,
-      "before": 0,
+      "before": 2,
       "after": 2,
       "missing": [
         {
@@ -2637,17 +2362,14 @@
           "source": "https://www.bceao.int/fr/content/billets-et-pieces"
         }
       ],
-      "added": [
-        "tg-2000",
-        "tg-10000"
-      ]
+      "added": []
     },
     {
       "id": "ml",
       "name": "Malí",
       "nameEn": "Mali",
       "total": 5,
-      "before": 0,
+      "before": 2,
       "after": 2,
       "missing": [
         {
@@ -2666,10 +2388,7 @@
           "source": "https://www.bceao.int/fr/content/billets-et-pieces"
         }
       ],
-      "added": [
-        "ml-2000",
-        "ml-10000"
-      ]
+      "added": []
     },
     {
       "id": "ua",
@@ -2723,45 +2442,17 @@
       "nameEn": "Kyrgyzstan",
       "total": 7,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "kg-20",
-          "value": 20,
-          "source": "https://www.nbkr.kg/index1.jsp?item=146&lang=ENG"
-        },
-        {
-          "id": "kg-50",
-          "value": 50,
-          "source": "https://www.nbkr.kg/index1.jsp?item=146&lang=ENG"
-        },
-        {
-          "id": "kg-100",
-          "value": 100,
-          "source": "https://www.nbkr.kg/index1.jsp?item=146&lang=ENG"
-        },
-        {
-          "id": "kg-200",
-          "value": 200,
-          "source": "https://www.nbkr.kg/index1.jsp?item=146&lang=ENG"
-        },
-        {
-          "id": "kg-500",
-          "value": 500,
-          "source": "https://www.nbkr.kg/index1.jsp?item=146&lang=ENG"
-        },
-        {
-          "id": "kg-1000",
-          "value": 1000,
-          "source": "https://www.nbkr.kg/index1.jsp?item=146&lang=ENG"
-        },
-        {
-          "id": "kg-5000",
-          "value": 5000,
-          "source": "https://www.nbkr.kg/index1.jsp?item=146&lang=ENG"
-        }
-      ],
-      "added": []
+      "after": 7,
+      "missing": [],
+      "added": [
+        "kg-20",
+        "kg-50",
+        "kg-100",
+        "kg-200",
+        "kg-500",
+        "kg-1000",
+        "kg-5000"
+      ]
     },
     {
       "id": "tj",

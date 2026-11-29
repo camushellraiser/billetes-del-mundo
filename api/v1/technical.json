@@ -5889,6 +5889,768 @@
       "source": "https://www.bceao.int/fr/content/billet-de-10000-fcfa",
       "basis": "issuer_reference",
       "reviewedAt": "2026-11-26"
+    },
+    "gt-1": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "José María Orellana",
+          "es": "Presidente de Guatemala de 1921 a 1926; durante su gobierno se estableció el quetzal como moneda.",
+          "en": "President of Guatemala from 1921 to 1926; the quetzal was established during his administration.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.banguat.gob.gt/sites/default/files/banguat/Publica/monedasybilletes/ilustraciones-denominaciones.htm",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "gt-5": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Justo Rufino Barrios",
+          "es": "Presidente liberal del siglo XIX e impulsor de la unión centroamericana.",
+          "en": "Nineteenth-century liberal president and advocate of Central American union.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.banguat.gob.gt/sites/default/files/banguat/Publica/monedasybilletes/ilustraciones-denominaciones.htm",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "gt-10": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Miguel García Granados",
+          "es": "Dirigente de la Revolución Liberal de 1871 y presidente de Guatemala.",
+          "en": "Leader of the 1871 Liberal Revolution and president of Guatemala.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.banguat.gob.gt/sites/default/files/banguat/Publica/monedasybilletes/ilustraciones-denominaciones.htm",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "gt-20": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Mariano Gálvez",
+          "es": "Jurista, figura de la independencia y jefe de Estado durante la Federación Centroamericana.",
+          "en": "Jurist, independence figure and head of state during the Central American Federation.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.banguat.gob.gt/sites/default/files/banguat/Publica/monedasybilletes/ilustraciones-denominaciones.htm",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "gt-50": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Carlos Zachrisson",
+          "es": "Ministro de Hacienda vinculado a la reforma monetaria de la década de 1920.",
+          "en": "Finance minister associated with the monetary reform of the 1920s.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.banguat.gob.gt/sites/default/files/banguat/Publica/monedasybilletes/ilustraciones-denominaciones.htm",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "gt-100": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Francisco Marroquín",
+          "es": "Primer obispo de Guatemala, impulsor de instituciones educativas coloniales.",
+          "en": "First bishop of Guatemala and promoter of colonial educational institutions.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.banguat.gob.gt/sites/default/files/banguat/Publica/monedasybilletes/ilustraciones-denominaciones.htm",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "gt-200": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Germán Alcántara",
+          "es": "Compositor y director musical, autor de La flor del café.",
+          "en": "Composer and conductor, author of La flor del café.",
+          "side": "front"
+        },
+        {
+          "name": "Mariano Valverde",
+          "es": "Compositor de Noche de luna entre ruinas.",
+          "en": "Composer of Noche de luna entre ruinas.",
+          "side": "front"
+        },
+        {
+          "name": "Sebastián Hurtado",
+          "es": "Marimbista asociado al desarrollo de la marimba cromática.",
+          "en": "Marimba musician associated with the development of the chromatic marimba.",
+          "side": "front"
+        }
+      ],
+      "source": "https://banguat.gob.gt/page/preguntas-frecuentes-sobre-el-nuevo-billete-de-q20000",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28",
+      "additionalSources": [
+        "https://www.banguat.gob.gt/sites/default/files/banguat/Publica/monedasybilletes/ilustraciones-denominaciones.htm"
+      ]
+    },
+    "ge-5": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Ivane Javakhishvili",
+          "es": "Historiador y fundador de la Universidad Estatal de Tiflis.",
+          "en": "Historian and founder of Tbilisi State University.",
+          "side": "front"
+        }
+      ],
+      "source": "https://nbg.gov.ge/en/georgian-money/banknotes",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "ge-10": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Akaki Tsereteli",
+          "es": "Poeta y escritor del renacimiento cultural georgiano.",
+          "en": "Poet and writer of the Georgian cultural revival.",
+          "side": "front"
+        }
+      ],
+      "source": "https://nbg.gov.ge/en/georgian-money/banknotes?id=8&lng=en&subpath=en",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "ge-20": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Ilia Chavchavadze",
+          "es": "Escritor y figura del movimiento cultural y nacional georgiano del siglo XIX.",
+          "en": "Writer and figure of the nineteenth-century Georgian cultural and national movement.",
+          "side": "front"
+        }
+      ],
+      "source": "https://nbg.gov.ge/en/georgian-money/banknotes?id=7&lng=en&subpath=en",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "ge-50": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Tamar de Georgia / Tamar of Georgia",
+          "es": "Reina de Georgia durante su época de mayor prosperidad medieval, entre 1184 y 1213.",
+          "en": "Queen of Georgia during its medieval golden age, from 1184 to 1213.",
+          "side": "front"
+        }
+      ],
+      "source": "https://nbg.gov.ge/en/georgian-money/banknotes?id=12&lng=en&subpath=en",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "ge-100": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Shota Rustaveli",
+          "es": "Poeta medieval, autor de El caballero en la piel de pantera.",
+          "en": "Medieval poet, author of The Knight in the Panther's Skin.",
+          "side": "front"
+        }
+      ],
+      "source": "https://nbg.gov.ge/en/georgian-money/banknotes?id=9",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "ge-200": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Kaikhosro (Kakutsa) Cholokashvili",
+          "es": "Figura de la resistencia georgiana al dominio soviético en los años veinte.",
+          "en": "Figure of Georgian resistance to Soviet rule in the 1920s.",
+          "side": "front"
+        }
+      ],
+      "source": "https://nbg.gov.ge/en/media/news/the-200-lari-is-one-of-the-most-secured-banknotes-in-the-world",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "bb-2": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "John Redman Bovell",
+          "es": "Agrónomo conocido por sus investigaciones sobre la caña de azúcar.",
+          "en": "Agronomist known for research on sugar cane.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.centralbank.org.bb/banknotes/2022-series-1",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "bb-5": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Frank Worrell",
+          "es": "Jugador de críquet y capitán de la selección de las Indias Occidentales.",
+          "en": "Cricketer and captain of the West Indies team.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.centralbank.org.bb/banknotes/2022-series-1",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "bb-10": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Charles Duncan O'Neal",
+          "es": "Médico y reformador social barbadense.",
+          "en": "Barbadian physician and social reformer.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.centralbank.org.bb/banknotes/2022-series-1",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "bb-20": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Samuel Jackman Prescod",
+          "es": "Político y defensor de los derechos de las personas libres de color; primer no blanco en la Asamblea de Barbados.",
+          "en": "Politician and advocate for the rights of free people of colour; first non-white member of the Barbados Assembly.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.centralbank.org.bb/banknotes/2022-series-1",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "bb-50": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Errol Barrow",
+          "es": "Primer ministro de Barbados al independizarse en 1966.",
+          "en": "Prime minister of Barbados at independence in 1966.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.centralbank.org.bb/banknotes/2022-series-1",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "bb-100": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Grantley Adams",
+          "es": "Primer jefe de gobierno de Barbados y primer ministro de la Federación de las Indias Occidentales.",
+          "en": "First head of government of Barbados and prime minister of the West Indies Federation.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.centralbank.org.bb/banknotes/2022-series-1",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "ro-1": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Nicolae Iorga",
+          "es": "Historiador, escritor y antiguo primer ministro rumano.",
+          "en": "Romanian historian, writer and former prime minister.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.valeorine.com/reference/banknotes-of-the-romanian-leu",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-11-28",
+      "additionalSources": [
+        "https://learn.planetbanknote.com/romania-banknotes/"
+      ]
+    },
+    "ro-5": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "George Enescu",
+          "es": "Compositor, violinista y director de orquesta.",
+          "en": "Composer, violinist and conductor.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.valeorine.com/reference/banknotes-of-the-romanian-leu",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-11-28",
+      "additionalSources": [
+        "https://learn.planetbanknote.com/romania-banknotes/"
+      ]
+    },
+    "ro-10": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Nicolae Grigorescu",
+          "es": "Pintor destacado de la escuela moderna rumana.",
+          "en": "Major painter of the modern Romanian school.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.valeorine.com/reference/banknotes-of-the-romanian-leu",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-11-28",
+      "additionalSources": [
+        "https://learn.planetbanknote.com/romania-banknotes/"
+      ]
+    },
+    "ro-20": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Ecaterina Teodoroiu",
+          "es": "Enfermera y militar rumana que participó en la Primera Guerra Mundial.",
+          "en": "Romanian nurse and soldier who served in the First World War.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.valeorine.com/reference/banknotes-of-the-romanian-leu",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-11-28",
+      "additionalSources": [
+        "https://learn.planetbanknote.com/romania-banknotes/"
+      ]
+    },
+    "ro-50": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Aurel Vlaicu",
+          "es": "Ingeniero e inventor, pionero de la aviación rumana.",
+          "en": "Engineer and inventor, pioneer of Romanian aviation.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.valeorine.com/reference/banknotes-of-the-romanian-leu",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-11-28",
+      "additionalSources": [
+        "https://learn.planetbanknote.com/romania-banknotes/"
+      ]
+    },
+    "ro-100": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Ion Luca Caragiale",
+          "es": "Dramaturgo y escritor conocido por su sátira social.",
+          "en": "Playwright and writer known for social satire.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.valeorine.com/reference/banknotes-of-the-romanian-leu",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-11-28",
+      "additionalSources": [
+        "https://learn.planetbanknote.com/romania-banknotes/"
+      ]
+    },
+    "ro-200": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Lucian Blaga",
+          "es": "Poeta, filósofo y diplomático rumano.",
+          "en": "Romanian poet, philosopher and diplomat.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.valeorine.com/reference/banknotes-of-the-romanian-leu",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-11-28",
+      "additionalSources": [
+        "https://learn.planetbanknote.com/romania-banknotes/"
+      ]
+    },
+    "ro-500": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Mihai Eminescu",
+          "es": "Poeta romántico, figura central de la literatura rumana.",
+          "en": "Romantic poet and central figure of Romanian literature.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.valeorine.com/reference/banknotes-of-the-romanian-leu",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-11-28",
+      "additionalSources": [
+        "https://learn.planetbanknote.com/romania-banknotes/"
+      ]
+    },
+    "kg-20": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Togolok Moldo",
+          "es": "Poeta y recopilador de la tradición oral kirguisa.",
+          "en": "Poet and collector of Kyrgyz oral traditions.",
+          "side": "front"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/Kyrgyz_som",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-11-28",
+      "additionalSources": [
+        "https://nbkr.kg/index1.jsp?item=146&lang=ENG"
+      ]
+    },
+    "kg-50": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Kurmanjan Datka",
+          "es": "Lideresa y estadista del siglo XIX, conocida como la reina de Alay.",
+          "en": "Nineteenth-century leader and stateswoman known as the Queen of Alay.",
+          "side": "front"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/Kyrgyz_som",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-11-28",
+      "additionalSources": [
+        "https://nbkr.kg/index1.jsp?item=146&lang=ENG"
+      ]
+    },
+    "kg-100": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Toktogul Satylganov",
+          "es": "Poeta, cantante e intérprete de komuz.",
+          "en": "Poet, singer and komuz performer.",
+          "side": "front"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/Kyrgyz_som",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-11-28",
+      "additionalSources": [
+        "https://nbkr.kg/index1.jsp?item=146&lang=ENG"
+      ]
+    },
+    "kg-200": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Alykul Osmonov",
+          "es": "Poeta y traductor kirguís.",
+          "en": "Kyrgyz poet and translator.",
+          "side": "front"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/Kyrgyz_som",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-11-28",
+      "additionalSources": [
+        "https://nbkr.kg/index1.jsp?item=146&lang=ENG"
+      ]
+    },
+    "kg-500": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Sayakbay Karalaev",
+          "es": "Narrador reconocido por sus interpretaciones de la epopeya de Manas.",
+          "en": "Storyteller renowned for his performances of the Manas epic.",
+          "side": "front"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/Kyrgyz_som",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-11-28",
+      "additionalSources": [
+        "https://nbkr.kg/index1.jsp?item=146&lang=ENG"
+      ]
+    },
+    "kg-1000": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Jusup Balasagyn",
+          "es": "Poeta y pensador medieval, autor de Kutadgu Bilig.",
+          "en": "Medieval poet and thinker, author of Kutadgu Bilig.",
+          "side": "front"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/Kyrgyz_som",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-11-28",
+      "additionalSources": [
+        "https://nbkr.kg/index1.jsp?item=146&lang=ENG"
+      ]
+    },
+    "kg-5000": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Suimenkul Chokmorov",
+          "es": "Actor de cine y pintor kirguís.",
+          "en": "Kyrgyz film actor and painter.",
+          "side": "front"
+        }
+      ],
+      "source": "https://en.wikipedia.org/wiki/Kyrgyz_som",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-11-28",
+      "additionalSources": [
+        "https://nbkr.kg/index1.jsp?item=146&lang=ENG"
+      ]
+    },
+    "uy-20": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Juan Zorrilla de San Martín",
+          "es": "Poeta, diplomático y autor de Tabaré.",
+          "en": "Poet, diplomat and author of Tabaré.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.monedasuruguay.com/bib/b/bcuarm12.pdf",
+      "basis": "issuer_publication_mirror",
+      "reviewedAt": "2026-11-28",
+      "additionalSources": [
+        "https://subsitio.bcu.gub.uy/billetes/"
+      ]
+    },
+    "uy-50": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "José Pedro Varela",
+          "es": "Educador y promotor de la reforma de la enseñanza pública uruguaya.",
+          "en": "Educator and promoter of Uruguayan public education reform.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.monedasuruguay.com/bib/b/bcuarm12.pdf",
+      "basis": "issuer_publication_mirror",
+      "reviewedAt": "2026-11-28",
+      "additionalSources": [
+        "https://subsitio.bcu.gub.uy/billetes/"
+      ]
+    },
+    "uy-100": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Eduardo Fabini",
+          "es": "Compositor y violinista uruguayo.",
+          "en": "Uruguayan composer and violinist.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.monedasuruguay.com/bib/b/bcuarm12.pdf",
+      "basis": "issuer_publication_mirror",
+      "reviewedAt": "2026-11-28",
+      "additionalSources": [
+        "https://subsitio.bcu.gub.uy/billetes/"
+      ]
+    },
+    "uy-200": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Pedro Figari",
+          "es": "Pintor, abogado y escritor conocido por sus escenas de la cultura rioplatense.",
+          "en": "Painter, lawyer and writer known for scenes of Río de la Plata culture.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.monedasuruguay.com/bib/b/bcuarm12.pdf",
+      "basis": "issuer_publication_mirror",
+      "reviewedAt": "2026-11-28",
+      "additionalSources": [
+        "https://subsitio.bcu.gub.uy/billetes/"
+      ]
+    },
+    "uy-500": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Alfredo Vásquez Acevedo",
+          "es": "Jurista y educador que fue rector de la Universidad de la República.",
+          "en": "Jurist and educator who served as rector of the University of the Republic.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.monedasuruguay.com/bib/b/bcuarm12.pdf",
+      "basis": "issuer_publication_mirror",
+      "reviewedAt": "2026-11-28",
+      "additionalSources": [
+        "https://subsitio.bcu.gub.uy/billetes/"
+      ]
+    },
+    "uy-1000": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Juana de Ibarbourou",
+          "es": "Poeta uruguaya conocida como Juana de América.",
+          "en": "Uruguayan poet known as Juana de América.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.monedasuruguay.com/bib/b/bcuarm12.pdf",
+      "basis": "issuer_publication_mirror",
+      "reviewedAt": "2026-11-28",
+      "additionalSources": [
+        "https://subsitio.bcu.gub.uy/billetes/"
+      ]
+    },
+    "na-10": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Sam Nujoma",
+          "es": "Dirigente independentista y primer presidente de Namibia (1990–2005).",
+          "en": "Independence leader and first president of Namibia (1990–2005).",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.bon.com.na/Currency/Namibian-notes/History-of-Namibian-Banknotes.aspx",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "na-20": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Sam Nujoma",
+          "es": "Dirigente independentista y primer presidente de Namibia (1990–2005).",
+          "en": "Independence leader and first president of Namibia (1990–2005).",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.bon.com.na/Currency/Namibian-notes/History-of-Namibian-Banknotes.aspx",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "na-50": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Hendrik Witbooi",
+          "es": "Líder nama que resistió la colonización alemana del territorio.",
+          "en": "Nama leader who resisted German colonial rule.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.bon.com.na/Currency/Namibian-notes/History-of-Namibian-Banknotes.aspx",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "na-100": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Hendrik Witbooi",
+          "es": "Líder nama que resistió la colonización alemana del territorio.",
+          "en": "Nama leader who resisted German colonial rule.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.bon.com.na/Currency/Namibian-notes/History-of-Namibian-Banknotes.aspx",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "na-200": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Hendrik Witbooi",
+          "es": "Líder nama que resistió la colonización alemana del territorio.",
+          "en": "Nama leader who resisted German colonial rule.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.bon.com.na/Currency/Namibian-notes/History-of-Namibian-Banknotes.aspx",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "kw-0.25": {
+      "kind": "architecture",
+      "people": [],
+      "es": "En la sexta emisión, los protagonistas del anverso son edificios emblemáticos de Kuwait, no retratos individuales. El reverso alude a logros y actividades nacionales.",
+      "en": "In the sixth issue, landmark Kuwaiti buildings are the main front motifs, not individual portraits. The reverse highlights national achievements and activities.",
+      "source": "https://www.cbk.gov.kw/en/banknotes-and-coins/banknotes/sixth-issue",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "kw-0.5": {
+      "kind": "architecture",
+      "people": [],
+      "es": "En la sexta emisión, los protagonistas del anverso son edificios emblemáticos de Kuwait, no retratos individuales. El reverso alude a logros y actividades nacionales.",
+      "en": "In the sixth issue, landmark Kuwaiti buildings are the main front motifs, not individual portraits. The reverse highlights national achievements and activities.",
+      "source": "https://www.cbk.gov.kw/en/banknotes-and-coins/banknotes/sixth-issue",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "kw-1": {
+      "kind": "architecture",
+      "people": [],
+      "es": "En la sexta emisión, los protagonistas del anverso son edificios emblemáticos de Kuwait, no retratos individuales. El reverso alude a logros y actividades nacionales.",
+      "en": "In the sixth issue, landmark Kuwaiti buildings are the main front motifs, not individual portraits. The reverse highlights national achievements and activities.",
+      "source": "https://www.cbk.gov.kw/en/banknotes-and-coins/banknotes/sixth-issue",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "kw-5": {
+      "kind": "architecture",
+      "people": [],
+      "es": "En la sexta emisión, los protagonistas del anverso son edificios emblemáticos de Kuwait, no retratos individuales. El reverso alude a logros y actividades nacionales.",
+      "en": "In the sixth issue, landmark Kuwaiti buildings are the main front motifs, not individual portraits. The reverse highlights national achievements and activities.",
+      "source": "https://www.cbk.gov.kw/en/banknotes-and-coins/banknotes/sixth-issue",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "kw-10": {
+      "kind": "architecture",
+      "people": [],
+      "es": "En la sexta emisión, los protagonistas del anverso son edificios emblemáticos de Kuwait, no retratos individuales. El reverso alude a logros y actividades nacionales.",
+      "en": "In the sixth issue, landmark Kuwaiti buildings are the main front motifs, not individual portraits. The reverse highlights national achievements and activities.",
+      "source": "https://www.cbk.gov.kw/en/banknotes-and-coins/banknotes/sixth-issue",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
+    },
+    "kw-20": {
+      "kind": "architecture",
+      "people": [],
+      "es": "En la sexta emisión, los protagonistas del anverso son edificios emblemáticos de Kuwait, no retratos individuales. El reverso alude a logros y actividades nacionales.",
+      "en": "In the sixth issue, landmark Kuwaiti buildings are the main front motifs, not individual portraits. The reverse highlights national achievements and activities.",
+      "source": "https://www.cbk.gov.kw/en/banknotes-and-coins/banknotes/sixth-issue",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-11-28"
     }
   }
 }
