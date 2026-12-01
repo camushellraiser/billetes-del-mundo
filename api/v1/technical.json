@@ -6651,6 +6651,1067 @@
       "source": "https://www.cbk.gov.kw/en/banknotes-and-coins/banknotes/sixth-issue",
       "basis": "issuer_reference",
       "reviewedAt": "2026-11-28"
+    },
+    "sa-5": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Salman bin Abdulaziz Al Saud",
+          "es": "Monarca que ascendió al trono en 2015; la sexta familia se presentó durante su reinado.",
+          "en": "Monarch who ascended the throne in 2015; the sixth series was introduced during his reign.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.sama.gov.sa/en-US/Currency/Pages/sixthIssue.aspx",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "sa-10": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Salman bin Abdulaziz Al Saud",
+          "es": "Monarca que ascendió al trono en 2015; la sexta familia se presentó durante su reinado.",
+          "en": "Monarch who ascended the throne in 2015; the sixth series was introduced during his reign.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.sama.gov.sa/en-US/Currency/Pages/sixthIssue.aspx",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "sa-50": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Salman bin Abdulaziz Al Saud",
+          "es": "Monarca que ascendió al trono en 2015; la sexta familia se presentó durante su reinado.",
+          "en": "Monarch who ascended the throne in 2015; the sixth series was introduced during his reign.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.sama.gov.sa/en-US/Currency/Pages/sixthIssue.aspx",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "sa-100": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Salman bin Abdulaziz Al Saud",
+          "es": "Monarca que ascendió al trono en 2015; la sexta familia se presentó durante su reinado.",
+          "en": "Monarch who ascended the throne in 2015; the sixth series was introduced during his reign.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.sama.gov.sa/en-US/Currency/Pages/sixthIssue.aspx",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "sa-200": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Abdulaziz bin Abdulrahman Al Saud",
+          "es": "Fundador del reino de Arabia Saudita en 1932 y su primer rey.",
+          "en": "Founder of the Kingdom of Saudi Arabia in 1932 and its first king.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.sama.gov.sa/en-US/Currency/Pages/sixthIssue.aspx",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "sa-500": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Abdulaziz bin Abdulrahman Al Saud",
+          "es": "Fundador del reino de Arabia Saudita en 1932 y su primer rey.",
+          "en": "Founder of the Kingdom of Saudi Arabia in 1932 and its first king.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.sama.gov.sa/en-US/Currency/Pages/sixthIssue.aspx",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "bw-10": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Mokgweetsi Masisi",
+          "es": "Presidente de Botsuana de 2018 a 2024. Su retrato se introdujo en la emisión de 2021.",
+          "en": "President of Botswana from 2018 to 2024. His portrait was introduced in the 2021 issue.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.bankofbotswana.bw/notes-and-coin/p10",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "additionalSources": [
+        "https://www.bankofbotswana.bw/content/history-botswana-currency"
+      ]
+    },
+    "bw-20": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Kgalemang Tumediso Motsete",
+          "es": "Educador, músico y autor del himno nacional de Botsuana.",
+          "en": "Educator, musician and composer of Botswana's national anthem.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.bankofbotswana.bw/notes-and-coin/p20",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "additionalSources": [
+        "https://www.bankofbotswana.bw/content/history-botswana-currency"
+      ]
+    },
+    "bw-50": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Seretse Khama",
+          "es": "Primer presidente de Botsuana tras la independencia en 1966.",
+          "en": "First president of Botswana following independence in 1966.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.bankofbotswana.bw/notes-and-coin/p50",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "additionalSources": [
+        "https://www.bankofbotswana.bw/content/history-botswana-currency"
+      ]
+    },
+    "bw-100": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Bathoen I",
+          "es": "Jefe tradicional del pueblo Bangwaketse; participó en la misión diplomática de 1895.",
+          "en": "Traditional leader of the Bangwaketse people; took part in the 1895 diplomatic mission.",
+          "side": "front"
+        },
+        {
+          "name": "Khama III",
+          "es": "Jefe tradicional de los Bangwato; participó en la misión de 1895.",
+          "en": "Traditional leader of the Bangwato; took part in the 1895 mission.",
+          "side": "front"
+        },
+        {
+          "name": "Sebele I",
+          "es": "Jefe tradicional de los Bakwena; participó en la misión de 1895.",
+          "en": "Traditional leader of the Bakwena; took part in the 1895 mission.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.bankofbotswana.bw/notes-and-coin/p100",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "additionalSources": [
+        "https://www.bankofbotswana.bw/content/history-botswana-currency"
+      ]
+    },
+    "bw-200": {
+      "kind": "scene",
+      "people": [],
+      "es": "El anverso muestra una maestra con sus alumnos: una representación del papel de las mujeres en la educación. El banco central no le asigna un nombre individual. El reverso muestra cebras.",
+      "en": "The front depicts a teacher with her pupils, representing women's contribution through education. The issuer does not name an individual. Zebras appear on the reverse.",
+      "source": "https://www.bankofbotswana.bw/notes-and-coin/p200",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "bo-10": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "José Santos Vargas",
+          "es": "Combatiente y cronista de la independencia, conocido como el Tambor Vargas.",
+          "en": "Independence fighter and chronicler known as Tambor Vargas.",
+          "side": "front"
+        },
+        {
+          "name": "Apiaguaiki Tüpa",
+          "es": "Líder guaraní que defendió las tierras de su pueblo.",
+          "en": "Guaraní leader who defended his people's lands.",
+          "side": "front"
+        },
+        {
+          "name": "Eustaquio Méndez",
+          "es": "Dirigente de la independencia de la región de Tarija, llamado Moto Méndez.",
+          "en": "Independence leader from Tarija, known as Moto Méndez.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.bcb.gob.bo/webdocs/nfb/billetes/nfb/billete10.html",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "bo-20": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Genoveva Ríos",
+          "es": "Recordada por preservar una bandera boliviana durante la ocupación de Antofagasta de 1879.",
+          "en": "Remembered for preserving a Bolivian flag during the 1879 occupation of Antofagasta.",
+          "side": "front"
+        },
+        {
+          "name": "Tomás Katari",
+          "es": "Dirigente indígena que denunció los abusos de las autoridades coloniales.",
+          "en": "Indigenous leader who challenged abuses by colonial authorities.",
+          "side": "front"
+        },
+        {
+          "name": "Pedro Ignacio Muiba",
+          "es": "Dirigente mojeño-trinitario de la resistencia contra el poder colonial.",
+          "en": "Mojeño-Trinitario leader of resistance against colonial rule.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.bcb.gob.bo/webdocs/nfb/billetes/nfb/billete20.html",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "bo-50": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Bruno Racua",
+          "es": "Figura indígena de la defensa del territorio boliviano durante el conflicto del Acre.",
+          "en": "Indigenous figure in the defence of Bolivian territory during the Acre conflict.",
+          "side": "front"
+        },
+        {
+          "name": "Pablo Zárate Willka",
+          "es": "Dirigente aimara de fines del siglo XIX.",
+          "en": "Aymara leader of the late nineteenth century.",
+          "side": "front"
+        },
+        {
+          "name": "José Manuel Baca (Cañoto)",
+          "es": "Músico, poeta y participante del movimiento independentista de Santa Cruz.",
+          "en": "Musician, poet and participant in the Santa Cruz independence movement.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.bcb.gob.bo/webdocs/nfb/billetes/nfb/billete50.html",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "bo-100": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Juana Azurduy de Padilla",
+          "es": "Dirigente de la independencia sudamericana, reconocida por su participación en las campañas del Alto Perú.",
+          "en": "South American independence leader recognized for her role in the Upper Peru campaigns.",
+          "side": "front"
+        },
+        {
+          "name": "Alejo Calatayud",
+          "es": "Platero que encabezó una protesta contra los abusos coloniales en Cochabamba en 1730.",
+          "en": "Silversmith who led a protest against colonial abuses in Cochabamba in 1730.",
+          "side": "front"
+        },
+        {
+          "name": "Antonio José de Sucre",
+          "es": "Dirigente de la independencia sudamericana y segundo presidente de Bolivia.",
+          "en": "South American independence leader and second president of Bolivia.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.bcb.gob.bo/webdocs/nfb/billetes/nfb/billete100.html",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "bo-200": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Tupak Katari (Julián Apaza)",
+          "es": "Líder aimara de la gran rebelión anticolonial de 1781.",
+          "en": "Aymara leader of the major anti-colonial uprising of 1781.",
+          "side": "front"
+        },
+        {
+          "name": "Bartolina Sisa",
+          "es": "Lideresa aimara que organizó y dirigió la resistencia indígena junto a Tupak Katari.",
+          "en": "Aymara leader who organized and led Indigenous resistance alongside Tupak Katari.",
+          "side": "front"
+        },
+        {
+          "name": "Simón Bolívar",
+          "es": "Figura central de la independencia sudamericana y primer presidente de Bolivia.",
+          "en": "Central figure of South American independence and first president of Bolivia.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.bcb.gob.bo/webdocs/nfb/billetes/nfb/billete200.html",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "bs-0.5": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Isabel II / Elizabeth II",
+          "es": "Reina de las Bahamas desde su independencia en 1973 hasta 2022, representada en el diseño catalogado.",
+          "en": "Queen of The Bahamas from independence in 1973 until 2022, depicted on the catalogued design.",
+          "side": "front"
+        },
+        {
+          "name": "Sister Sarah",
+          "es": "Figura del mercado de artesanías de Nassau, representada en una escena de venta tradicional.",
+          "en": "Figure from Nassau's straw market, depicted in a traditional market scene.",
+          "side": "back"
+        }
+      ],
+      "source": "https://www.centralbankbahamas.com/banknotes",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "bs-1": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Lynden O. Pindling",
+          "es": "Primer ministro durante la independencia de las Bahamas en 1973.",
+          "en": "Prime minister during Bahamian independence in 1973.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.centralbankbahamas.com/banknotes",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "bs-3": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Isabel II / Elizabeth II",
+          "es": "Reina de las Bahamas desde su independencia en 1973 hasta 2022, representada en el diseño catalogado.",
+          "en": "Queen of The Bahamas from independence in 1973 until 2022, depicted on the catalogued design.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.centralbankbahamas.com/banknotes",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "bs-5": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Cecil Wallace-Whitfield",
+          "es": "Político bahameño y figura fundadora del Movimiento Nacional Libre.",
+          "en": "Bahamian politician and founding figure of the Free National Movement.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.centralbankbahamas.com/banknotes",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "bs-10": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Stafford L. Sands",
+          "es": "Político y ministro de Finanzas vinculado al desarrollo del turismo bahameño.",
+          "en": "Politician and finance minister associated with the development of Bahamian tourism.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.centralbankbahamas.com/banknotes",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "bs-20": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Milo B. Butler",
+          "es": "Primer gobernador general bahameño después de la independencia.",
+          "en": "First Bahamian governor-general after independence.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.centralbankbahamas.com/banknotes",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "bs-50": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Roland T. Symonette",
+          "es": "Primer jefe de gobierno de las Bahamas bajo su sistema de autogobierno interno.",
+          "en": "First head of government of The Bahamas under internal self-government.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.centralbankbahamas.com/banknotes",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "bs-100": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Arthur D. Hanna",
+          "es": "Político, viceprimer ministro y posteriormente gobernador general; retrato de la serie CRISP Evolution.",
+          "en": "Politician, deputy prime minister and later governor-general; portrait in the CRISP Evolution series.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.centralbankbahamas.com/banknotes",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "do-50": {
+      "kind": "architecture",
+      "people": [],
+      "es": "El diseño principal presenta dos templos: la Catedral de Santo Domingo y la basílica de Higüey. No se trata de un retrato individual.",
+      "en": "The principal design depicts Santo Domingo Cathedral and the basilica in Higüey, rather than an individual portrait.",
+      "source": "https://www.bancentral.gov.do/a/CustomView/6062-billetes",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "do-1000": {
+      "kind": "architecture",
+      "people": [],
+      "es": "El Palacio Nacional domina el anverso y el Alcázar de Colón el reverso. Los motivos principales son arquitectónicos.",
+      "en": "The National Palace dominates the front and the Alcázar de Colón the reverse. The principal motifs are architectural.",
+      "source": "https://www.bancentral.gov.do/a/CustomView/6062-billetes",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "do-100": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Juan Pablo Duarte",
+          "es": "Fundador de La Trinitaria y figura central de la independencia dominicana.",
+          "en": "Founder of La Trinitaria and central figure in Dominican independence.",
+          "side": "front"
+        },
+        {
+          "name": "Francisco del Rosario Sánchez",
+          "es": "Dirigente de la proclamación de independencia de 1844.",
+          "en": "Leader of the 1844 declaration of independence.",
+          "side": "front"
+        },
+        {
+          "name": "Matías Ramón Mella",
+          "es": "Prócer que participó en la proclamación de la República Dominicana.",
+          "en": "Founding figure who participated in the proclamation of the Dominican Republic.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.bancentral.gov.do/a/CustomView/6062-billetes",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "do-200": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Patria Mirabal",
+          "es": "Activista de la resistencia a la dictadura de Rafael Trujillo.",
+          "en": "Activist in the resistance to Rafael Trujillo's dictatorship.",
+          "side": "front"
+        },
+        {
+          "name": "Minerva Mirabal",
+          "es": "Activista y organizadora del movimiento opositor al régimen de Trujillo.",
+          "en": "Activist and organizer of the opposition to Trujillo's regime.",
+          "side": "front"
+        },
+        {
+          "name": "María Teresa Mirabal",
+          "es": "Participante del movimiento de resistencia; fue asesinada junto con sus hermanas en 1960.",
+          "en": "Member of the resistance; killed alongside her sisters in 1960.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.bancentral.gov.do/a/CustomView/6062-billetes",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "do-500": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Salomé Ureña",
+          "es": "Poeta y educadora, promotora de la educación superior femenina.",
+          "en": "Poet and educator who promoted higher education for women.",
+          "side": "front"
+        },
+        {
+          "name": "Pedro Henríquez Ureña",
+          "es": "Ensayista, filólogo y crítico literario dominicano, hijo de Salomé Ureña.",
+          "en": "Dominican essayist, philologist and literary critic, son of Salomé Ureña.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.bancentral.gov.do/a/CustomView/6062-billetes",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "do-2000": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "José Reyes",
+          "es": "Compositor de la música del himno nacional dominicano.",
+          "en": "Composer of the music of the Dominican national anthem.",
+          "side": "front"
+        },
+        {
+          "name": "Emilio Prud'Homme",
+          "es": "Poeta, educador y autor de la letra del himno nacional dominicano.",
+          "en": "Poet, educator and author of the lyrics of the Dominican national anthem.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.bancentral.gov.do/a/CustomView/6062-billetes",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "sr-5": {
+      "kind": "architecture",
+      "people": [],
+      "es": "El motivo común del anverso es la sede del Banco Central de Surinam. El reverso presenta naturaleza o actividades productivas. El emisor no identifica un retrato personal principal para esta familia.",
+      "en": "The common front motif is the Central Bank of Suriname building. The back features nature or productive activities. The issuer does not identify a main personal portrait for this family.",
+      "source": "https://www.cbvs.sr/financieel-systeem/munten-en-biljetten-in-circulatie",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "sr-10": {
+      "kind": "architecture",
+      "people": [],
+      "es": "El motivo común del anverso es la sede del Banco Central de Surinam. El reverso presenta naturaleza o actividades productivas. El emisor no identifica un retrato personal principal para esta familia.",
+      "en": "The common front motif is the Central Bank of Suriname building. The back features nature or productive activities. The issuer does not identify a main personal portrait for this family.",
+      "source": "https://www.cbvs.sr/financieel-systeem/munten-en-biljetten-in-circulatie",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "sr-20": {
+      "kind": "architecture",
+      "people": [],
+      "es": "El motivo común del anverso es la sede del Banco Central de Surinam. El reverso presenta naturaleza o actividades productivas. El emisor no identifica un retrato personal principal para esta familia.",
+      "en": "The common front motif is the Central Bank of Suriname building. The back features nature or productive activities. The issuer does not identify a main personal portrait for this family.",
+      "source": "https://www.cbvs.sr/financieel-systeem/munten-en-biljetten-in-circulatie",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "sr-50": {
+      "kind": "architecture",
+      "people": [],
+      "es": "El motivo común del anverso es la sede del Banco Central de Surinam. El reverso presenta naturaleza o actividades productivas. El emisor no identifica un retrato personal principal para esta familia.",
+      "en": "The common front motif is the Central Bank of Suriname building. The back features nature or productive activities. The issuer does not identify a main personal portrait for this family.",
+      "source": "https://www.cbvs.sr/financieel-systeem/munten-en-biljetten-in-circulatie",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "sr-100": {
+      "kind": "architecture",
+      "people": [],
+      "es": "El motivo común del anverso es la sede del Banco Central de Surinam. El reverso presenta naturaleza o actividades productivas. El emisor no identifica un retrato personal principal para esta familia.",
+      "en": "The common front motif is the Central Bank of Suriname building. The back features nature or productive activities. The issuer does not identify a main personal portrait for this family.",
+      "source": "https://www.cbvs.sr/financieel-systeem/munten-en-biljetten-in-circulatie",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "sr-200": {
+      "kind": "architecture",
+      "people": [],
+      "es": "El motivo común del anverso es la sede del Banco Central de Surinam. El reverso presenta naturaleza o actividades productivas. El emisor no identifica un retrato personal principal para esta familia.",
+      "en": "The common front motif is the Central Bank of Suriname building. The back features nature or productive activities. The issuer does not identify a main personal portrait for this family.",
+      "source": "https://www.cbvs.sr/financieel-systeem/munten-en-biljetten-in-circulatie",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "sr-500": {
+      "kind": "architecture",
+      "people": [],
+      "es": "El motivo común del anverso es la sede del Banco Central de Surinam. El reverso presenta naturaleza o actividades productivas. El emisor no identifica un retrato personal principal para esta familia.",
+      "en": "The common front motif is the Central Bank of Suriname building. The back features nature or productive activities. The issuer does not identify a main personal portrait for this family.",
+      "source": "https://www.cbvs.sr/financieel-systeem/munten-en-biljetten-in-circulatie",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "cm-500": {
+      "kind": "scene",
+      "people": [],
+      "es": "Diseño regional compartido de la BEAC dedicado a agricultura moderna. El emisor describe una iconografía temática y no identifica a una persona concreta por nombre en esta ficha; la identificación individual, si procede, requiere documentación adicional.",
+      "en": "Shared BEAC regional design devoted to modern agriculture. The issuer describes thematic imagery and does not name an individual in this description; further documentation would be needed for any individual identification.",
+      "source": "https://www.beac.int/billets-pieces/signes-monetaires/billets-de-gamme-2020/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "cm-1000": {
+      "kind": "scene",
+      "people": [],
+      "es": "Diseño regional compartido de la BEAC dedicado a salud. El emisor describe una iconografía temática y no identifica a una persona concreta por nombre en esta ficha; la identificación individual, si procede, requiere documentación adicional.",
+      "en": "Shared BEAC regional design devoted to healthcare. The issuer describes thematic imagery and does not name an individual in this description; further documentation would be needed for any individual identification.",
+      "source": "https://www.beac.int/billets-pieces/signes-monetaires/billets-de-gamme-2020/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "cm-2000": {
+      "kind": "scene",
+      "people": [],
+      "es": "Diseño regional compartido de la BEAC dedicado a protección de la flora. El emisor describe una iconografía temática y no identifica a una persona concreta por nombre en esta ficha; la identificación individual, si procede, requiere documentación adicional.",
+      "en": "Shared BEAC regional design devoted to plant conservation. The issuer describes thematic imagery and does not name an individual in this description; further documentation would be needed for any individual identification.",
+      "source": "https://www.beac.int/billets-pieces/signes-monetaires/billets-de-gamme-2020/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "cm-5000": {
+      "kind": "scene",
+      "people": [],
+      "es": "Diseño regional compartido de la BEAC dedicado a protección de la fauna. El emisor describe una iconografía temática y no identifica a una persona concreta por nombre en esta ficha; la identificación individual, si procede, requiere documentación adicional.",
+      "en": "Shared BEAC regional design devoted to wildlife conservation. The issuer describes thematic imagery and does not name an individual in this description; further documentation would be needed for any individual identification.",
+      "source": "https://www.beac.int/billets-pieces/signes-monetaires/billets-de-gamme-2020/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "cm-10000": {
+      "kind": "scene",
+      "people": [],
+      "es": "Diseño regional compartido de la BEAC dedicado a educación. El emisor describe una iconografía temática y no identifica a una persona concreta por nombre en esta ficha; la identificación individual, si procede, requiere documentación adicional.",
+      "en": "Shared BEAC regional design devoted to education. The issuer describes thematic imagery and does not name an individual in this description; further documentation would be needed for any individual identification.",
+      "source": "https://www.beac.int/billets-pieces/signes-monetaires/billets-de-gamme-2020/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "td-500": {
+      "kind": "scene",
+      "people": [],
+      "es": "Diseño regional compartido de la BEAC dedicado a agricultura moderna. El emisor describe una iconografía temática y no identifica a una persona concreta por nombre en esta ficha; la identificación individual, si procede, requiere documentación adicional.",
+      "en": "Shared BEAC regional design devoted to modern agriculture. The issuer describes thematic imagery and does not name an individual in this description; further documentation would be needed for any individual identification.",
+      "source": "https://www.beac.int/billets-pieces/signes-monetaires/billets-de-gamme-2020/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "td-1000": {
+      "kind": "scene",
+      "people": [],
+      "es": "Diseño regional compartido de la BEAC dedicado a salud. El emisor describe una iconografía temática y no identifica a una persona concreta por nombre en esta ficha; la identificación individual, si procede, requiere documentación adicional.",
+      "en": "Shared BEAC regional design devoted to healthcare. The issuer describes thematic imagery and does not name an individual in this description; further documentation would be needed for any individual identification.",
+      "source": "https://www.beac.int/billets-pieces/signes-monetaires/billets-de-gamme-2020/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "td-2000": {
+      "kind": "scene",
+      "people": [],
+      "es": "Diseño regional compartido de la BEAC dedicado a protección de la flora. El emisor describe una iconografía temática y no identifica a una persona concreta por nombre en esta ficha; la identificación individual, si procede, requiere documentación adicional.",
+      "en": "Shared BEAC regional design devoted to plant conservation. The issuer describes thematic imagery and does not name an individual in this description; further documentation would be needed for any individual identification.",
+      "source": "https://www.beac.int/billets-pieces/signes-monetaires/billets-de-gamme-2020/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "td-5000": {
+      "kind": "scene",
+      "people": [],
+      "es": "Diseño regional compartido de la BEAC dedicado a protección de la fauna. El emisor describe una iconografía temática y no identifica a una persona concreta por nombre en esta ficha; la identificación individual, si procede, requiere documentación adicional.",
+      "en": "Shared BEAC regional design devoted to wildlife conservation. The issuer describes thematic imagery and does not name an individual in this description; further documentation would be needed for any individual identification.",
+      "source": "https://www.beac.int/billets-pieces/signes-monetaires/billets-de-gamme-2020/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "td-10000": {
+      "kind": "scene",
+      "people": [],
+      "es": "Diseño regional compartido de la BEAC dedicado a educación. El emisor describe una iconografía temática y no identifica a una persona concreta por nombre en esta ficha; la identificación individual, si procede, requiere documentación adicional.",
+      "en": "Shared BEAC regional design devoted to education. The issuer describes thematic imagery and does not name an individual in this description; further documentation would be needed for any individual identification.",
+      "source": "https://www.beac.int/billets-pieces/signes-monetaires/billets-de-gamme-2020/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "ga-500": {
+      "kind": "scene",
+      "people": [],
+      "es": "Diseño regional compartido de la BEAC dedicado a agricultura moderna. El emisor describe una iconografía temática y no identifica a una persona concreta por nombre en esta ficha; la identificación individual, si procede, requiere documentación adicional.",
+      "en": "Shared BEAC regional design devoted to modern agriculture. The issuer describes thematic imagery and does not name an individual in this description; further documentation would be needed for any individual identification.",
+      "source": "https://www.beac.int/billets-pieces/signes-monetaires/billets-de-gamme-2020/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "ga-1000": {
+      "kind": "scene",
+      "people": [],
+      "es": "Diseño regional compartido de la BEAC dedicado a salud. El emisor describe una iconografía temática y no identifica a una persona concreta por nombre en esta ficha; la identificación individual, si procede, requiere documentación adicional.",
+      "en": "Shared BEAC regional design devoted to healthcare. The issuer describes thematic imagery and does not name an individual in this description; further documentation would be needed for any individual identification.",
+      "source": "https://www.beac.int/billets-pieces/signes-monetaires/billets-de-gamme-2020/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "ga-2000": {
+      "kind": "scene",
+      "people": [],
+      "es": "Diseño regional compartido de la BEAC dedicado a protección de la flora. El emisor describe una iconografía temática y no identifica a una persona concreta por nombre en esta ficha; la identificación individual, si procede, requiere documentación adicional.",
+      "en": "Shared BEAC regional design devoted to plant conservation. The issuer describes thematic imagery and does not name an individual in this description; further documentation would be needed for any individual identification.",
+      "source": "https://www.beac.int/billets-pieces/signes-monetaires/billets-de-gamme-2020/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "ga-5000": {
+      "kind": "scene",
+      "people": [],
+      "es": "Diseño regional compartido de la BEAC dedicado a protección de la fauna. El emisor describe una iconografía temática y no identifica a una persona concreta por nombre en esta ficha; la identificación individual, si procede, requiere documentación adicional.",
+      "en": "Shared BEAC regional design devoted to wildlife conservation. The issuer describes thematic imagery and does not name an individual in this description; further documentation would be needed for any individual identification.",
+      "source": "https://www.beac.int/billets-pieces/signes-monetaires/billets-de-gamme-2020/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "ga-10000": {
+      "kind": "scene",
+      "people": [],
+      "es": "Diseño regional compartido de la BEAC dedicado a educación. El emisor describe una iconografía temática y no identifica a una persona concreta por nombre en esta ficha; la identificación individual, si procede, requiere documentación adicional.",
+      "en": "Shared BEAC regional design devoted to education. The issuer describes thematic imagery and does not name an individual in this description; further documentation would be needed for any individual identification.",
+      "source": "https://www.beac.int/billets-pieces/signes-monetaires/billets-de-gamme-2020/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "cg-500": {
+      "kind": "scene",
+      "people": [],
+      "es": "Diseño regional compartido de la BEAC dedicado a agricultura moderna. El emisor describe una iconografía temática y no identifica a una persona concreta por nombre en esta ficha; la identificación individual, si procede, requiere documentación adicional.",
+      "en": "Shared BEAC regional design devoted to modern agriculture. The issuer describes thematic imagery and does not name an individual in this description; further documentation would be needed for any individual identification.",
+      "source": "https://www.beac.int/billets-pieces/signes-monetaires/billets-de-gamme-2020/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "cg-1000": {
+      "kind": "scene",
+      "people": [],
+      "es": "Diseño regional compartido de la BEAC dedicado a salud. El emisor describe una iconografía temática y no identifica a una persona concreta por nombre en esta ficha; la identificación individual, si procede, requiere documentación adicional.",
+      "en": "Shared BEAC regional design devoted to healthcare. The issuer describes thematic imagery and does not name an individual in this description; further documentation would be needed for any individual identification.",
+      "source": "https://www.beac.int/billets-pieces/signes-monetaires/billets-de-gamme-2020/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "cg-2000": {
+      "kind": "scene",
+      "people": [],
+      "es": "Diseño regional compartido de la BEAC dedicado a protección de la flora. El emisor describe una iconografía temática y no identifica a una persona concreta por nombre en esta ficha; la identificación individual, si procede, requiere documentación adicional.",
+      "en": "Shared BEAC regional design devoted to plant conservation. The issuer describes thematic imagery and does not name an individual in this description; further documentation would be needed for any individual identification.",
+      "source": "https://www.beac.int/billets-pieces/signes-monetaires/billets-de-gamme-2020/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "cg-5000": {
+      "kind": "scene",
+      "people": [],
+      "es": "Diseño regional compartido de la BEAC dedicado a protección de la fauna. El emisor describe una iconografía temática y no identifica a una persona concreta por nombre en esta ficha; la identificación individual, si procede, requiere documentación adicional.",
+      "en": "Shared BEAC regional design devoted to wildlife conservation. The issuer describes thematic imagery and does not name an individual in this description; further documentation would be needed for any individual identification.",
+      "source": "https://www.beac.int/billets-pieces/signes-monetaires/billets-de-gamme-2020/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "cg-10000": {
+      "kind": "scene",
+      "people": [],
+      "es": "Diseño regional compartido de la BEAC dedicado a educación. El emisor describe una iconografía temática y no identifica a una persona concreta por nombre en esta ficha; la identificación individual, si procede, requiere documentación adicional.",
+      "en": "Shared BEAC regional design devoted to education. The issuer describes thematic imagery and does not name an individual in this description; further documentation would be needed for any individual identification.",
+      "source": "https://www.beac.int/billets-pieces/signes-monetaires/billets-de-gamme-2020/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "gq-500": {
+      "kind": "scene",
+      "people": [],
+      "es": "Diseño regional compartido de la BEAC dedicado a agricultura moderna. El emisor describe una iconografía temática y no identifica a una persona concreta por nombre en esta ficha; la identificación individual, si procede, requiere documentación adicional.",
+      "en": "Shared BEAC regional design devoted to modern agriculture. The issuer describes thematic imagery and does not name an individual in this description; further documentation would be needed for any individual identification.",
+      "source": "https://www.beac.int/billets-pieces/signes-monetaires/billets-de-gamme-2020/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "gq-1000": {
+      "kind": "scene",
+      "people": [],
+      "es": "Diseño regional compartido de la BEAC dedicado a salud. El emisor describe una iconografía temática y no identifica a una persona concreta por nombre en esta ficha; la identificación individual, si procede, requiere documentación adicional.",
+      "en": "Shared BEAC regional design devoted to healthcare. The issuer describes thematic imagery and does not name an individual in this description; further documentation would be needed for any individual identification.",
+      "source": "https://www.beac.int/billets-pieces/signes-monetaires/billets-de-gamme-2020/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "gq-2000": {
+      "kind": "scene",
+      "people": [],
+      "es": "Diseño regional compartido de la BEAC dedicado a protección de la flora. El emisor describe una iconografía temática y no identifica a una persona concreta por nombre en esta ficha; la identificación individual, si procede, requiere documentación adicional.",
+      "en": "Shared BEAC regional design devoted to plant conservation. The issuer describes thematic imagery and does not name an individual in this description; further documentation would be needed for any individual identification.",
+      "source": "https://www.beac.int/billets-pieces/signes-monetaires/billets-de-gamme-2020/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "gq-5000": {
+      "kind": "scene",
+      "people": [],
+      "es": "Diseño regional compartido de la BEAC dedicado a protección de la fauna. El emisor describe una iconografía temática y no identifica a una persona concreta por nombre en esta ficha; la identificación individual, si procede, requiere documentación adicional.",
+      "en": "Shared BEAC regional design devoted to wildlife conservation. The issuer describes thematic imagery and does not name an individual in this description; further documentation would be needed for any individual identification.",
+      "source": "https://www.beac.int/billets-pieces/signes-monetaires/billets-de-gamme-2020/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "gq-10000": {
+      "kind": "scene",
+      "people": [],
+      "es": "Diseño regional compartido de la BEAC dedicado a educación. El emisor describe una iconografía temática y no identifica a una persona concreta por nombre en esta ficha; la identificación individual, si procede, requiere documentación adicional.",
+      "en": "Shared BEAC regional design devoted to education. The issuer describes thematic imagery and does not name an individual in this description; further documentation would be needed for any individual identification.",
+      "source": "https://www.beac.int/billets-pieces/signes-monetaires/billets-de-gamme-2020/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "sn-500": {
+      "kind": "symbolic",
+      "people": [],
+      "es": "El símbolo común de la familia es el pez sierra estilizado, emblema de la BCEAO. El reverso del diseño catalogado muestra hipopótamos, según el catálogo existente; el motivo principal no es un retrato personal.",
+      "en": "The common family symbol is the stylized sawfish, the BCEAO emblem. The catalogued reverse depicts hippopotamuses, according to the existing catalogue; the main motif is not an individual portrait.",
+      "source": "https://www.bceao.int/index.php/fr/communique-presse/communique-de-presse-relatif-la-mise-en-circulation-le-30-novembre-2012-dun",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "sn-1000": {
+      "kind": "symbolic",
+      "people": [],
+      "es": "El símbolo común de la familia es el pez sierra estilizado, emblema de la BCEAO. El reverso del diseño catalogado muestra fauna de África occidental, según el catálogo existente; el motivo principal no es un retrato personal.",
+      "en": "The common family symbol is the stylized sawfish, the BCEAO emblem. The catalogued reverse depicts West African wildlife, according to the existing catalogue; the main motif is not an individual portrait.",
+      "source": "https://www.bceao.int/index.php/fr/communique-presse/communique-de-presse-relatif-la-mise-en-circulation-le-30-novembre-2012-dun",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "sn-5000": {
+      "kind": "symbolic",
+      "people": [],
+      "es": "El símbolo común de la familia es el pez sierra estilizado, emblema de la BCEAO. El reverso del diseño catalogado muestra antílopes, según el catálogo existente; el motivo principal no es un retrato personal.",
+      "en": "The common family symbol is the stylized sawfish, the BCEAO emblem. The catalogued reverse depicts antelopes, according to the existing catalogue; the main motif is not an individual portrait.",
+      "source": "https://www.bceao.int/index.php/fr/communique-presse/communique-de-presse-relatif-la-mise-en-circulation-le-30-novembre-2012-dun",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "ci-500": {
+      "kind": "symbolic",
+      "people": [],
+      "es": "El símbolo común de la familia es el pez sierra estilizado, emblema de la BCEAO. El reverso del diseño catalogado muestra hipopótamos, según el catálogo existente; el motivo principal no es un retrato personal.",
+      "en": "The common family symbol is the stylized sawfish, the BCEAO emblem. The catalogued reverse depicts hippopotamuses, according to the existing catalogue; the main motif is not an individual portrait.",
+      "source": "https://www.bceao.int/index.php/fr/communique-presse/communique-de-presse-relatif-la-mise-en-circulation-le-30-novembre-2012-dun",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "ci-1000": {
+      "kind": "symbolic",
+      "people": [],
+      "es": "El símbolo común de la familia es el pez sierra estilizado, emblema de la BCEAO. El reverso del diseño catalogado muestra fauna de África occidental, según el catálogo existente; el motivo principal no es un retrato personal.",
+      "en": "The common family symbol is the stylized sawfish, the BCEAO emblem. The catalogued reverse depicts West African wildlife, according to the existing catalogue; the main motif is not an individual portrait.",
+      "source": "https://www.bceao.int/index.php/fr/communique-presse/communique-de-presse-relatif-la-mise-en-circulation-le-30-novembre-2012-dun",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "ci-5000": {
+      "kind": "symbolic",
+      "people": [],
+      "es": "El símbolo común de la familia es el pez sierra estilizado, emblema de la BCEAO. El reverso del diseño catalogado muestra antílopes, según el catálogo existente; el motivo principal no es un retrato personal.",
+      "en": "The common family symbol is the stylized sawfish, the BCEAO emblem. The catalogued reverse depicts antelopes, according to the existing catalogue; the main motif is not an individual portrait.",
+      "source": "https://www.bceao.int/index.php/fr/communique-presse/communique-de-presse-relatif-la-mise-en-circulation-le-30-novembre-2012-dun",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "bj-500": {
+      "kind": "symbolic",
+      "people": [],
+      "es": "El símbolo común de la familia es el pez sierra estilizado, emblema de la BCEAO. El reverso del diseño catalogado muestra hipopótamos, según el catálogo existente; el motivo principal no es un retrato personal.",
+      "en": "The common family symbol is the stylized sawfish, the BCEAO emblem. The catalogued reverse depicts hippopotamuses, according to the existing catalogue; the main motif is not an individual portrait.",
+      "source": "https://www.bceao.int/index.php/fr/communique-presse/communique-de-presse-relatif-la-mise-en-circulation-le-30-novembre-2012-dun",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "bj-1000": {
+      "kind": "symbolic",
+      "people": [],
+      "es": "El símbolo común de la familia es el pez sierra estilizado, emblema de la BCEAO. El reverso del diseño catalogado muestra fauna de África occidental, según el catálogo existente; el motivo principal no es un retrato personal.",
+      "en": "The common family symbol is the stylized sawfish, the BCEAO emblem. The catalogued reverse depicts West African wildlife, according to the existing catalogue; the main motif is not an individual portrait.",
+      "source": "https://www.bceao.int/index.php/fr/communique-presse/communique-de-presse-relatif-la-mise-en-circulation-le-30-novembre-2012-dun",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "bj-5000": {
+      "kind": "symbolic",
+      "people": [],
+      "es": "El símbolo común de la familia es el pez sierra estilizado, emblema de la BCEAO. El reverso del diseño catalogado muestra antílopes, según el catálogo existente; el motivo principal no es un retrato personal.",
+      "en": "The common family symbol is the stylized sawfish, the BCEAO emblem. The catalogued reverse depicts antelopes, according to the existing catalogue; the main motif is not an individual portrait.",
+      "source": "https://www.bceao.int/index.php/fr/communique-presse/communique-de-presse-relatif-la-mise-en-circulation-le-30-novembre-2012-dun",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "tg-500": {
+      "kind": "symbolic",
+      "people": [],
+      "es": "El símbolo común de la familia es el pez sierra estilizado, emblema de la BCEAO. El reverso del diseño catalogado muestra hipopótamos, según el catálogo existente; el motivo principal no es un retrato personal.",
+      "en": "The common family symbol is the stylized sawfish, the BCEAO emblem. The catalogued reverse depicts hippopotamuses, according to the existing catalogue; the main motif is not an individual portrait.",
+      "source": "https://www.bceao.int/index.php/fr/communique-presse/communique-de-presse-relatif-la-mise-en-circulation-le-30-novembre-2012-dun",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "tg-1000": {
+      "kind": "symbolic",
+      "people": [],
+      "es": "El símbolo común de la familia es el pez sierra estilizado, emblema de la BCEAO. El reverso del diseño catalogado muestra fauna de África occidental, según el catálogo existente; el motivo principal no es un retrato personal.",
+      "en": "The common family symbol is the stylized sawfish, the BCEAO emblem. The catalogued reverse depicts West African wildlife, according to the existing catalogue; the main motif is not an individual portrait.",
+      "source": "https://www.bceao.int/index.php/fr/communique-presse/communique-de-presse-relatif-la-mise-en-circulation-le-30-novembre-2012-dun",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "tg-5000": {
+      "kind": "symbolic",
+      "people": [],
+      "es": "El símbolo común de la familia es el pez sierra estilizado, emblema de la BCEAO. El reverso del diseño catalogado muestra antílopes, según el catálogo existente; el motivo principal no es un retrato personal.",
+      "en": "The common family symbol is the stylized sawfish, the BCEAO emblem. The catalogued reverse depicts antelopes, according to the existing catalogue; the main motif is not an individual portrait.",
+      "source": "https://www.bceao.int/index.php/fr/communique-presse/communique-de-presse-relatif-la-mise-en-circulation-le-30-novembre-2012-dun",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "ml-500": {
+      "kind": "symbolic",
+      "people": [],
+      "es": "El símbolo común de la familia es el pez sierra estilizado, emblema de la BCEAO. El reverso del diseño catalogado muestra hipopótamos, según el catálogo existente; el motivo principal no es un retrato personal.",
+      "en": "The common family symbol is the stylized sawfish, the BCEAO emblem. The catalogued reverse depicts hippopotamuses, according to the existing catalogue; the main motif is not an individual portrait.",
+      "source": "https://www.bceao.int/index.php/fr/communique-presse/communique-de-presse-relatif-la-mise-en-circulation-le-30-novembre-2012-dun",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "ml-1000": {
+      "kind": "symbolic",
+      "people": [],
+      "es": "El símbolo común de la familia es el pez sierra estilizado, emblema de la BCEAO. El reverso del diseño catalogado muestra fauna de África occidental, según el catálogo existente; el motivo principal no es un retrato personal.",
+      "en": "The common family symbol is the stylized sawfish, the BCEAO emblem. The catalogued reverse depicts West African wildlife, according to the existing catalogue; the main motif is not an individual portrait.",
+      "source": "https://www.bceao.int/index.php/fr/communique-presse/communique-de-presse-relatif-la-mise-en-circulation-le-30-novembre-2012-dun",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "ml-5000": {
+      "kind": "symbolic",
+      "people": [],
+      "es": "El símbolo común de la familia es el pez sierra estilizado, emblema de la BCEAO. El reverso del diseño catalogado muestra antílopes, según el catálogo existente; el motivo principal no es un retrato personal.",
+      "en": "The common family symbol is the stylized sawfish, the BCEAO emblem. The catalogued reverse depicts antelopes, according to the existing catalogue; the main motif is not an individual portrait.",
+      "source": "https://www.bceao.int/index.php/fr/communique-presse/communique-de-presse-relatif-la-mise-en-circulation-le-30-novembre-2012-dun",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "ng-200": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Ahmadu Bello",
+          "es": "Líder político y primer jefe de gobierno de la Región Norte de Nigeria, de 1954 a 1966; conocido como Sardauna de Sokoto.",
+          "en": "Political leader and first premier of Northern Nigeria from 1954 to 1966; known as the Sardauna of Sokoto.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.cbn.gov.ng/currency/FeaturesCoins.html",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "additionalSources": [
+        "https://www.cbn.gov.ng/Out/2022/CCD/securityfeatures2022notes.pdf"
+      ]
+    },
+    "ke-50": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Jomo Kenyatta",
+          "es": "Primer presidente de Kenia. En la familia de 2019 aparece su estatua junto al centro internacional de convenciones de Nairobi, no un retrato principal aislado.",
+          "en": "First president of Kenya. The 2019 family depicts his statue alongside Nairobi's international convention centre rather than a standalone main portrait.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.centralbank.go.ke/2019/06/01/launch-of-the-new-generation-banknotes/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "additionalSources": [
+        "https://www.si.edu/object/50-shillings-kenya-2019%3Anmah_1970111",
+        "https://www.banknotes.com/ke.htm"
+      ]
+    },
+    "ke-100": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Jomo Kenyatta",
+          "es": "Primer presidente de Kenia. En la familia de 2019 aparece su estatua junto al centro internacional de convenciones de Nairobi, no un retrato principal aislado.",
+          "en": "First president of Kenya. The 2019 family depicts his statue alongside Nairobi's international convention centre rather than a standalone main portrait.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.centralbank.go.ke/2019/06/01/launch-of-the-new-generation-banknotes/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "additionalSources": [
+        "https://www.si.edu/object/50-shillings-kenya-2019%3Anmah_1970111",
+        "https://www.banknotes.com/ke.htm"
+      ]
+    },
+    "ke-200": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Jomo Kenyatta",
+          "es": "Primer presidente de Kenia. En la familia de 2019 aparece su estatua junto al centro internacional de convenciones de Nairobi, no un retrato principal aislado.",
+          "en": "First president of Kenya. The 2019 family depicts his statue alongside Nairobi's international convention centre rather than a standalone main portrait.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.centralbank.go.ke/2019/06/01/launch-of-the-new-generation-banknotes/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "additionalSources": [
+        "https://www.si.edu/object/50-shillings-kenya-2019%3Anmah_1970111",
+        "https://www.banknotes.com/ke.htm"
+      ]
+    },
+    "ke-500": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Jomo Kenyatta",
+          "es": "Primer presidente de Kenia. En la familia de 2019 aparece su estatua junto al centro internacional de convenciones de Nairobi, no un retrato principal aislado.",
+          "en": "First president of Kenya. The 2019 family depicts his statue alongside Nairobi's international convention centre rather than a standalone main portrait.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.centralbank.go.ke/2019/06/01/launch-of-the-new-generation-banknotes/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "additionalSources": [
+        "https://www.si.edu/object/50-shillings-kenya-2019%3Anmah_1970111",
+        "https://www.banknotes.com/ke.htm"
+      ]
+    },
+    "ke-1000": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Jomo Kenyatta",
+          "es": "Primer presidente de Kenia. En la familia de 2019 aparece su estatua junto al centro internacional de convenciones de Nairobi, no un retrato principal aislado.",
+          "en": "First president of Kenya. The 2019 family depicts his statue alongside Nairobi's international convention centre rather than a standalone main portrait.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.centralbank.go.ke/2019/06/01/launch-of-the-new-generation-banknotes/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "additionalSources": [
+        "https://www.si.edu/object/50-shillings-kenya-2019%3Anmah_1970111",
+        "https://www.banknotes.com/ke.htm"
+      ]
     }
   }
 }

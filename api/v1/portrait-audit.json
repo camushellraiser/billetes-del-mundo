@@ -1,22 +1,22 @@
 {
-  "date": "2026-11-28",
-  "version": "2.9.5",
-  "scope": "Coverage and structural validation; researched new entries with source links. Not exhaustive verification of all prior entries or all figures.",
+  "date": "2026-12-01",
+  "version": "2.9.6",
+  "scope": "Coverage and structural validation, not exhaustive independent verification of earlier entries. Regional thematic descriptions count as context, not confirmed individual portrait identities.",
   "before": {
-    "total": 738,
-    "withContext": 354,
-    "pending": 384,
-    "completeCountries": 56
-  },
-  "after": {
     "total": 738,
     "withContext": 405,
     "pending": 333,
-    "named": 304,
-    "completeCountries": 64,
-    "countriesWithContext": 71
+    "completeCountries": 64
   },
-  "added": 51,
+  "after": {
+    "total": 738,
+    "withContext": 488,
+    "pending": 250,
+    "named": 337,
+    "completeCountries": 82,
+    "countriesWithContext": 83
+  },
+  "added": 83,
   "invalidRecords": [],
   "countries": [
     {
@@ -417,19 +417,10 @@
       "name": "Rumania",
       "nameEn": "Romania",
       "total": 8,
-      "before": 0,
+      "before": 8,
       "after": 8,
       "missing": [],
-      "added": [
-        "ro-1",
-        "ro-5",
-        "ro-10",
-        "ro-20",
-        "ro-50",
-        "ro-100",
-        "ro-200",
-        "ro-500"
-      ]
+      "added": []
     },
     {
       "id": "dk",
@@ -528,40 +519,16 @@
       "nameEn": "Saudi Arabia",
       "total": 6,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "sa-5",
-          "value": 5,
-          "source": "https://www.sama.gov.sa/en-US/Currency/Pages/sixthIssue.aspx"
-        },
-        {
-          "id": "sa-10",
-          "value": 10,
-          "source": "https://www.sama.gov.sa/en-US/Currency/Pages/sixthIssue.aspx"
-        },
-        {
-          "id": "sa-50",
-          "value": 50,
-          "source": "https://www.sama.gov.sa/en-US/Currency/Pages/sixthIssue.aspx"
-        },
-        {
-          "id": "sa-100",
-          "value": 100,
-          "source": "https://www.sama.gov.sa/en-US/Currency/Pages/sixthIssue.aspx"
-        },
-        {
-          "id": "sa-200",
-          "value": 200,
-          "source": "https://www.sama.gov.sa/en-US/Currency/Pages/sixthIssue.aspx"
-        },
-        {
-          "id": "sa-500",
-          "value": 500,
-          "source": "https://www.sama.gov.sa/en-US/Currency/Pages/sixthIssue.aspx"
-        }
-      ],
-      "added": []
+      "after": 6,
+      "missing": [],
+      "added": [
+        "sa-5",
+        "sa-10",
+        "sa-50",
+        "sa-100",
+        "sa-200",
+        "sa-500"
+      ]
     },
     {
       "id": "qa",
@@ -609,51 +576,25 @@
       "nameEn": "Botswana",
       "total": 5,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "bw-10",
-          "value": 10,
-          "source": "https://www.bankofbotswana.bw/notes-and-coin/p10"
-        },
-        {
-          "id": "bw-20",
-          "value": 20,
-          "source": "https://www.bankofbotswana.bw/notes-and-coin/p20"
-        },
-        {
-          "id": "bw-50",
-          "value": 50,
-          "source": "https://www.bankofbotswana.bw/notes-and-coin/p50"
-        },
-        {
-          "id": "bw-100",
-          "value": 100,
-          "source": "https://www.bankofbotswana.bw/notes-and-coin/p100"
-        },
-        {
-          "id": "bw-200",
-          "value": 200,
-          "source": "https://www.bankofbotswana.bw/notes-and-coin/p200"
-        }
-      ],
-      "added": []
+      "after": 5,
+      "missing": [],
+      "added": [
+        "bw-10",
+        "bw-20",
+        "bw-50",
+        "bw-100",
+        "bw-200"
+      ]
     },
     {
       "id": "na",
       "name": "Namibia",
       "nameEn": "Namibia",
       "total": 5,
-      "before": 0,
+      "before": 5,
       "after": 5,
       "missing": [],
-      "added": [
-        "na-10",
-        "na-20",
-        "na-50",
-        "na-100",
-        "na-200"
-      ]
+      "added": []
     },
     {
       "id": "ke",
@@ -661,35 +602,15 @@
       "nameEn": "Kenya",
       "total": 5,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "ke-50",
-          "value": 50,
-          "source": "https://www.centralbank.go.ke/currency-services/"
-        },
-        {
-          "id": "ke-100",
-          "value": 100,
-          "source": "https://www.centralbank.go.ke/currency-services/"
-        },
-        {
-          "id": "ke-200",
-          "value": 200,
-          "source": "https://www.centralbank.go.ke/currency-services/"
-        },
-        {
-          "id": "ke-500",
-          "value": 500,
-          "source": "https://www.centralbank.go.ke/currency-services/"
-        },
-        {
-          "id": "ke-1000",
-          "value": 1000,
-          "source": "https://www.centralbank.go.ke/currency-services/"
-        }
-      ],
-      "added": []
+      "after": 5,
+      "missing": [],
+      "added": [
+        "ke-50",
+        "ke-100",
+        "ke-200",
+        "ke-500",
+        "ke-1000"
+      ]
     },
     {
       "id": "tz",
@@ -819,18 +740,10 @@
       "name": "Guatemala",
       "nameEn": "Guatemala",
       "total": 8,
-      "before": 1,
+      "before": 8,
       "after": 8,
       "missing": [],
-      "added": [
-        "gt-1",
-        "gt-5",
-        "gt-10",
-        "gt-20",
-        "gt-50",
-        "gt-100",
-        "gt-200"
-      ]
+      "added": []
     },
     {
       "id": "cr",
@@ -847,17 +760,10 @@
       "name": "Uruguay",
       "nameEn": "Uruguay",
       "total": 7,
-      "before": 1,
+      "before": 7,
       "after": 7,
       "missing": [],
-      "added": [
-        "uy-20",
-        "uy-50",
-        "uy-100",
-        "uy-200",
-        "uy-500",
-        "uy-1000"
-      ]
+      "added": []
     },
     {
       "id": "py",
@@ -1027,17 +933,10 @@
       "name": "Georgia",
       "nameEn": "Georgia",
       "total": 6,
-      "before": 0,
+      "before": 6,
       "after": 6,
       "missing": [],
-      "added": [
-        "ge-5",
-        "ge-10",
-        "ge-20",
-        "ge-50",
-        "ge-100",
-        "ge-200"
-      ]
+      "added": []
     },
     {
       "id": "am",
@@ -1249,15 +1148,11 @@
       "nameEn": "Nigeria",
       "total": 8,
       "before": 7,
-      "after": 7,
-      "missing": [
-        {
-          "id": "ng-200",
-          "value": 200,
-          "source": "https://www.cbn.gov.ng/currency/legaltender.html"
-        }
-      ],
-      "added": []
+      "after": 8,
+      "missing": [],
+      "added": [
+        "ng-200"
+      ]
     },
     {
       "id": "et",
@@ -1352,35 +1247,15 @@
       "nameEn": "Bolivia",
       "total": 5,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "bo-10",
-          "value": 10,
-          "source": "https://www.bcb.gob.bo/webdocs/nfb/billetes/nfb/billete10.html"
-        },
-        {
-          "id": "bo-20",
-          "value": 20,
-          "source": "https://www.bcb.gob.bo/webdocs/nfb/billetes/nfb/billete20.html"
-        },
-        {
-          "id": "bo-50",
-          "value": 50,
-          "source": "https://www.bcb.gob.bo/webdocs/nfb/billetes/nfb/billete50.html"
-        },
-        {
-          "id": "bo-100",
-          "value": 100,
-          "source": "https://www.bcb.gob.bo/webdocs/nfb/billetes/nfb/billete100.html"
-        },
-        {
-          "id": "bo-200",
-          "value": 200,
-          "source": "https://www.bcb.gob.bo/webdocs/nfb/billetes/nfb/billete200.html"
-        }
-      ],
-      "added": []
+      "after": 5,
+      "missing": [],
+      "added": [
+        "bo-10",
+        "bo-20",
+        "bo-50",
+        "bo-100",
+        "bo-200"
+      ]
     },
     {
       "id": "do",
@@ -1388,40 +1263,16 @@
       "nameEn": "Dominican Republic",
       "total": 6,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "do-50",
-          "value": 50,
-          "source": "https://www.bancentral.gov.do/a/CustomView/6064-billetes-en-circulacion"
-        },
-        {
-          "id": "do-100",
-          "value": 100,
-          "source": "https://www.bancentral.gov.do/a/CustomView/6064-billetes-en-circulacion"
-        },
-        {
-          "id": "do-200",
-          "value": 200,
-          "source": "https://www.bancentral.gov.do/a/CustomView/6064-billetes-en-circulacion"
-        },
-        {
-          "id": "do-500",
-          "value": 500,
-          "source": "https://www.bancentral.gov.do/a/CustomView/6064-billetes-en-circulacion"
-        },
-        {
-          "id": "do-1000",
-          "value": 1000,
-          "source": "https://www.bancentral.gov.do/a/CustomView/6064-billetes-en-circulacion"
-        },
-        {
-          "id": "do-2000",
-          "value": 2000,
-          "source": "https://www.bancentral.gov.do/a/CustomView/6064-billetes-en-circulacion"
-        }
-      ],
-      "added": []
+      "after": 6,
+      "missing": [],
+      "added": [
+        "do-50",
+        "do-100",
+        "do-200",
+        "do-500",
+        "do-1000",
+        "do-2000"
+      ]
     },
     {
       "id": "hn",
@@ -1541,67 +1392,28 @@
       "nameEn": "Bahamas",
       "total": 8,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "bs-0.5",
-          "value": 0.5,
-          "source": "https://www.centralbankbahamas.com/banknotes"
-        },
-        {
-          "id": "bs-1",
-          "value": 1,
-          "source": "https://www.centralbankbahamas.com/banknotes"
-        },
-        {
-          "id": "bs-3",
-          "value": 3,
-          "source": "https://www.centralbankbahamas.com/banknotes"
-        },
-        {
-          "id": "bs-5",
-          "value": 5,
-          "source": "https://www.centralbankbahamas.com/banknotes"
-        },
-        {
-          "id": "bs-10",
-          "value": 10,
-          "source": "https://www.centralbankbahamas.com/banknotes"
-        },
-        {
-          "id": "bs-20",
-          "value": 20,
-          "source": "https://www.centralbankbahamas.com/banknotes"
-        },
-        {
-          "id": "bs-50",
-          "value": 50,
-          "source": "https://www.centralbankbahamas.com/banknotes"
-        },
-        {
-          "id": "bs-100",
-          "value": 100,
-          "source": "https://www.centralbankbahamas.com/banknotes"
-        }
-      ],
-      "added": []
+      "after": 8,
+      "missing": [],
+      "added": [
+        "bs-0.5",
+        "bs-1",
+        "bs-3",
+        "bs-5",
+        "bs-10",
+        "bs-20",
+        "bs-50",
+        "bs-100"
+      ]
     },
     {
       "id": "bb",
       "name": "Barbados",
       "nameEn": "Barbados",
       "total": 6,
-      "before": 0,
+      "before": 6,
       "after": 6,
       "missing": [],
-      "added": [
-        "bb-2",
-        "bb-5",
-        "bb-10",
-        "bb-20",
-        "bb-50",
-        "bb-100"
-      ]
+      "added": []
     },
     {
       "id": "bz",
@@ -1945,17 +1757,10 @@
       "name": "Kuwait",
       "nameEn": "Kuwait",
       "total": 6,
-      "before": 0,
+      "before": 6,
       "after": 6,
       "missing": [],
-      "added": [
-        "kw-0.25",
-        "kw-0.5",
-        "kw-1",
-        "kw-5",
-        "kw-10",
-        "kw-20"
-      ]
+      "added": []
     },
     {
       "id": "bh",
@@ -2086,35 +1891,15 @@
       "nameEn": "Cameroon",
       "total": 5,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "cm-500",
-          "value": 500,
-          "source": "https://www.beac.int/accueil/billets-gamme-2020/"
-        },
-        {
-          "id": "cm-1000",
-          "value": 1000,
-          "source": "https://www.beac.int/accueil/billets-gamme-2020/"
-        },
-        {
-          "id": "cm-2000",
-          "value": 2000,
-          "source": "https://www.beac.int/accueil/billets-gamme-2020/"
-        },
-        {
-          "id": "cm-5000",
-          "value": 5000,
-          "source": "https://www.beac.int/accueil/billets-gamme-2020/"
-        },
-        {
-          "id": "cm-10000",
-          "value": 10000,
-          "source": "https://www.beac.int/accueil/billets-gamme-2020/"
-        }
-      ],
-      "added": []
+      "after": 5,
+      "missing": [],
+      "added": [
+        "cm-500",
+        "cm-1000",
+        "cm-2000",
+        "cm-5000",
+        "cm-10000"
+      ]
     },
     {
       "id": "td",
@@ -2122,35 +1907,15 @@
       "nameEn": "Chad",
       "total": 5,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "td-500",
-          "value": 500,
-          "source": "https://www.beac.int/accueil/billets-gamme-2020/"
-        },
-        {
-          "id": "td-1000",
-          "value": 1000,
-          "source": "https://www.beac.int/accueil/billets-gamme-2020/"
-        },
-        {
-          "id": "td-2000",
-          "value": 2000,
-          "source": "https://www.beac.int/accueil/billets-gamme-2020/"
-        },
-        {
-          "id": "td-5000",
-          "value": 5000,
-          "source": "https://www.beac.int/accueil/billets-gamme-2020/"
-        },
-        {
-          "id": "td-10000",
-          "value": 10000,
-          "source": "https://www.beac.int/accueil/billets-gamme-2020/"
-        }
-      ],
-      "added": []
+      "after": 5,
+      "missing": [],
+      "added": [
+        "td-500",
+        "td-1000",
+        "td-2000",
+        "td-5000",
+        "td-10000"
+      ]
     },
     {
       "id": "ga",
@@ -2158,35 +1923,15 @@
       "nameEn": "Gabon",
       "total": 5,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "ga-500",
-          "value": 500,
-          "source": "https://www.beac.int/accueil/billets-gamme-2020/"
-        },
-        {
-          "id": "ga-1000",
-          "value": 1000,
-          "source": "https://www.beac.int/accueil/billets-gamme-2020/"
-        },
-        {
-          "id": "ga-2000",
-          "value": 2000,
-          "source": "https://www.beac.int/accueil/billets-gamme-2020/"
-        },
-        {
-          "id": "ga-5000",
-          "value": 5000,
-          "source": "https://www.beac.int/accueil/billets-gamme-2020/"
-        },
-        {
-          "id": "ga-10000",
-          "value": 10000,
-          "source": "https://www.beac.int/accueil/billets-gamme-2020/"
-        }
-      ],
-      "added": []
+      "after": 5,
+      "missing": [],
+      "added": [
+        "ga-500",
+        "ga-1000",
+        "ga-2000",
+        "ga-5000",
+        "ga-10000"
+      ]
     },
     {
       "id": "cg",
@@ -2194,35 +1939,15 @@
       "nameEn": "Republic of the Congo",
       "total": 5,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "cg-500",
-          "value": 500,
-          "source": "https://www.beac.int/accueil/billets-gamme-2020/"
-        },
-        {
-          "id": "cg-1000",
-          "value": 1000,
-          "source": "https://www.beac.int/accueil/billets-gamme-2020/"
-        },
-        {
-          "id": "cg-2000",
-          "value": 2000,
-          "source": "https://www.beac.int/accueil/billets-gamme-2020/"
-        },
-        {
-          "id": "cg-5000",
-          "value": 5000,
-          "source": "https://www.beac.int/accueil/billets-gamme-2020/"
-        },
-        {
-          "id": "cg-10000",
-          "value": 10000,
-          "source": "https://www.beac.int/accueil/billets-gamme-2020/"
-        }
-      ],
-      "added": []
+      "after": 5,
+      "missing": [],
+      "added": [
+        "cg-500",
+        "cg-1000",
+        "cg-2000",
+        "cg-5000",
+        "cg-10000"
+      ]
     },
     {
       "id": "gq",
@@ -2230,35 +1955,15 @@
       "nameEn": "Equatorial Guinea",
       "total": 5,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "gq-500",
-          "value": 500,
-          "source": "https://www.beac.int/accueil/billets-gamme-2020/"
-        },
-        {
-          "id": "gq-1000",
-          "value": 1000,
-          "source": "https://www.beac.int/accueil/billets-gamme-2020/"
-        },
-        {
-          "id": "gq-2000",
-          "value": 2000,
-          "source": "https://www.beac.int/accueil/billets-gamme-2020/"
-        },
-        {
-          "id": "gq-5000",
-          "value": 5000,
-          "source": "https://www.beac.int/accueil/billets-gamme-2020/"
-        },
-        {
-          "id": "gq-10000",
-          "value": 10000,
-          "source": "https://www.beac.int/accueil/billets-gamme-2020/"
-        }
-      ],
-      "added": []
+      "after": 5,
+      "missing": [],
+      "added": [
+        "gq-500",
+        "gq-1000",
+        "gq-2000",
+        "gq-5000",
+        "gq-10000"
+      ]
     },
     {
       "id": "sn",
@@ -2266,25 +1971,13 @@
       "nameEn": "Senegal",
       "total": 5,
       "before": 2,
-      "after": 2,
-      "missing": [
-        {
-          "id": "sn-500",
-          "value": 500,
-          "source": "https://www.bceao.int/fr/content/billets-et-pieces"
-        },
-        {
-          "id": "sn-1000",
-          "value": 1000,
-          "source": "https://www.bceao.int/fr/content/billets-et-pieces"
-        },
-        {
-          "id": "sn-5000",
-          "value": 5000,
-          "source": "https://www.bceao.int/fr/content/billets-et-pieces"
-        }
-      ],
-      "added": []
+      "after": 5,
+      "missing": [],
+      "added": [
+        "sn-500",
+        "sn-1000",
+        "sn-5000"
+      ]
     },
     {
       "id": "ci",
@@ -2292,25 +1985,13 @@
       "nameEn": "Côte d’Ivoire",
       "total": 5,
       "before": 2,
-      "after": 2,
-      "missing": [
-        {
-          "id": "ci-500",
-          "value": 500,
-          "source": "https://www.bceao.int/fr/content/billets-et-pieces"
-        },
-        {
-          "id": "ci-1000",
-          "value": 1000,
-          "source": "https://www.bceao.int/fr/content/billets-et-pieces"
-        },
-        {
-          "id": "ci-5000",
-          "value": 5000,
-          "source": "https://www.bceao.int/fr/content/billets-et-pieces"
-        }
-      ],
-      "added": []
+      "after": 5,
+      "missing": [],
+      "added": [
+        "ci-500",
+        "ci-1000",
+        "ci-5000"
+      ]
     },
     {
       "id": "bj",
@@ -2318,25 +1999,13 @@
       "nameEn": "Benin",
       "total": 5,
       "before": 2,
-      "after": 2,
-      "missing": [
-        {
-          "id": "bj-500",
-          "value": 500,
-          "source": "https://www.bceao.int/fr/content/billets-et-pieces"
-        },
-        {
-          "id": "bj-1000",
-          "value": 1000,
-          "source": "https://www.bceao.int/fr/content/billets-et-pieces"
-        },
-        {
-          "id": "bj-5000",
-          "value": 5000,
-          "source": "https://www.bceao.int/fr/content/billets-et-pieces"
-        }
-      ],
-      "added": []
+      "after": 5,
+      "missing": [],
+      "added": [
+        "bj-500",
+        "bj-1000",
+        "bj-5000"
+      ]
     },
     {
       "id": "tg",
@@ -2344,25 +2013,13 @@
       "nameEn": "Togo",
       "total": 5,
       "before": 2,
-      "after": 2,
-      "missing": [
-        {
-          "id": "tg-500",
-          "value": 500,
-          "source": "https://www.bceao.int/fr/content/billets-et-pieces"
-        },
-        {
-          "id": "tg-1000",
-          "value": 1000,
-          "source": "https://www.bceao.int/fr/content/billets-et-pieces"
-        },
-        {
-          "id": "tg-5000",
-          "value": 5000,
-          "source": "https://www.bceao.int/fr/content/billets-et-pieces"
-        }
-      ],
-      "added": []
+      "after": 5,
+      "missing": [],
+      "added": [
+        "tg-500",
+        "tg-1000",
+        "tg-5000"
+      ]
     },
     {
       "id": "ml",
@@ -2370,25 +2027,13 @@
       "nameEn": "Mali",
       "total": 5,
       "before": 2,
-      "after": 2,
-      "missing": [
-        {
-          "id": "ml-500",
-          "value": 500,
-          "source": "https://www.bceao.int/fr/content/billets-et-pieces"
-        },
-        {
-          "id": "ml-1000",
-          "value": 1000,
-          "source": "https://www.bceao.int/fr/content/billets-et-pieces"
-        },
-        {
-          "id": "ml-5000",
-          "value": 5000,
-          "source": "https://www.bceao.int/fr/content/billets-et-pieces"
-        }
-      ],
-      "added": []
+      "after": 5,
+      "missing": [],
+      "added": [
+        "ml-500",
+        "ml-1000",
+        "ml-5000"
+      ]
     },
     {
       "id": "ua",
@@ -2441,18 +2086,10 @@
       "name": "Kirguistán",
       "nameEn": "Kyrgyzstan",
       "total": 7,
-      "before": 0,
+      "before": 7,
       "after": 7,
       "missing": [],
-      "added": [
-        "kg-20",
-        "kg-50",
-        "kg-100",
-        "kg-200",
-        "kg-500",
-        "kg-1000",
-        "kg-5000"
-      ]
+      "added": []
     },
     {
       "id": "tj",
@@ -2918,45 +2555,17 @@
       "nameEn": "Suriname",
       "total": 7,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "sr-5",
-          "value": 5,
-          "source": "https://www.cbvs.sr/financieel-systeem/munten-en-biljetten-in-circulatie"
-        },
-        {
-          "id": "sr-10",
-          "value": 10,
-          "source": "https://www.cbvs.sr/financieel-systeem/munten-en-biljetten-in-circulatie"
-        },
-        {
-          "id": "sr-20",
-          "value": 20,
-          "source": "https://www.cbvs.sr/financieel-systeem/munten-en-biljetten-in-circulatie"
-        },
-        {
-          "id": "sr-50",
-          "value": 50,
-          "source": "https://www.cbvs.sr/financieel-systeem/munten-en-biljetten-in-circulatie"
-        },
-        {
-          "id": "sr-100",
-          "value": 100,
-          "source": "https://www.cbvs.sr/financieel-systeem/munten-en-biljetten-in-circulatie"
-        },
-        {
-          "id": "sr-200",
-          "value": 200,
-          "source": "https://www.cbvs.sr/financieel-systeem/munten-en-biljetten-in-circulatie"
-        },
-        {
-          "id": "sr-500",
-          "value": 500,
-          "source": "https://www.cbvs.sr/financieel-systeem/munten-en-biljetten-in-circulatie"
-        }
-      ],
-      "added": []
+      "after": 7,
+      "missing": [],
+      "added": [
+        "sr-5",
+        "sr-10",
+        "sr-20",
+        "sr-50",
+        "sr-100",
+        "sr-200",
+        "sr-500"
+      ]
     },
     {
       "id": "ht",
