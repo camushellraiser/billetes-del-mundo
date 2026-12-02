@@ -1,22 +1,22 @@
 {
   "date": "2026-12-01",
-  "version": "2.9.6",
+  "version": "2.9.7",
   "scope": "Coverage and structural validation, not exhaustive independent verification of earlier entries. Regional thematic descriptions count as context, not confirmed individual portrait identities.",
   "before": {
     "total": 738,
-    "withContext": 405,
-    "pending": 333,
-    "completeCountries": 64
+    "withContext": 488,
+    "pending": 250,
+    "completeCountries": 82
   },
   "after": {
     "total": 738,
-    "withContext": 488,
-    "pending": 250,
-    "named": 337,
-    "completeCountries": 82,
-    "countriesWithContext": 83
+    "withContext": 513,
+    "pending": 225,
+    "named": 348,
+    "completeCountries": 86,
+    "countriesWithContext": 87
   },
-  "added": 83,
+  "added": 25,
   "invalidRecords": [],
   "countries": [
     {
@@ -65,30 +65,14 @@
       "nameEn": "Argentina",
       "total": 4,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "ar-1000",
-          "value": 1000,
-          "source": "https://www.bcra.gob.ar/MediosPago/Emisiones_vigentes.asp"
-        },
-        {
-          "id": "ar-2000",
-          "value": 2000,
-          "source": "https://www.bcra.gob.ar/MediosPago/Emisiones_vigentes.asp"
-        },
-        {
-          "id": "ar-10000",
-          "value": 10000,
-          "source": "https://www.bcra.gob.ar/MediosPago/Emisiones_vigentes.asp"
-        },
-        {
-          "id": "ar-20000",
-          "value": 20000,
-          "source": "https://www.bcra.gob.ar/MediosPago/Emisiones_vigentes.asp"
-        }
-      ],
-      "added": []
+      "after": 4,
+      "missing": [],
+      "added": [
+        "ar-1000",
+        "ar-2000",
+        "ar-10000",
+        "ar-20000"
+      ]
     },
     {
       "id": "cl",
@@ -518,17 +502,10 @@
       "name": "Arabia Saudita",
       "nameEn": "Saudi Arabia",
       "total": 6,
-      "before": 0,
+      "before": 6,
       "after": 6,
       "missing": [],
-      "added": [
-        "sa-5",
-        "sa-10",
-        "sa-50",
-        "sa-100",
-        "sa-200",
-        "sa-500"
-      ]
+      "added": []
     },
     {
       "id": "qa",
@@ -575,16 +552,10 @@
       "name": "Botsuana",
       "nameEn": "Botswana",
       "total": 5,
-      "before": 0,
+      "before": 5,
       "after": 5,
       "missing": [],
-      "added": [
-        "bw-10",
-        "bw-20",
-        "bw-50",
-        "bw-100",
-        "bw-200"
-      ]
+      "added": []
     },
     {
       "id": "na",
@@ -601,16 +572,10 @@
       "name": "Kenia",
       "nameEn": "Kenya",
       "total": 5,
-      "before": 0,
+      "before": 5,
       "after": 5,
       "missing": [],
-      "added": [
-        "ke-50",
-        "ke-100",
-        "ke-200",
-        "ke-500",
-        "ke-1000"
-      ]
+      "added": []
     },
     {
       "id": "tz",
@@ -954,45 +919,17 @@
       "nameEn": "Azerbaijan",
       "total": 7,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "az-1",
-          "value": 1,
-          "source": "https://www.cbar.az/moneymarks/banknotes/detail/227?language=en"
-        },
-        {
-          "id": "az-5",
-          "value": 5,
-          "source": "https://cbar.az/page-28/currency-in-circulation?language=en"
-        },
-        {
-          "id": "az-10",
-          "value": 10,
-          "source": "https://www.cbar.az/moneymarks/banknotes/detail/217?language=en"
-        },
-        {
-          "id": "az-20",
-          "value": 20,
-          "source": "https://www.cbar.az/moneymarks/banknotes/detail/150?language=en"
-        },
-        {
-          "id": "az-50",
-          "value": 50,
-          "source": "https://www.cbar.az/moneymarks/banknotes/detail/230?language=en"
-        },
-        {
-          "id": "az-100",
-          "value": 100,
-          "source": "https://www.cbar.az/moneymarks/banknotes/detail/235?language=en"
-        },
-        {
-          "id": "az-200",
-          "value": 200,
-          "source": "https://www.cbar.az/moneymarks/banknotes/detail/78?language=en"
-        }
-      ],
-      "added": []
+      "after": 7,
+      "missing": [],
+      "added": [
+        "az-1",
+        "az-5",
+        "az-10",
+        "az-20",
+        "az-50",
+        "az-100",
+        "az-200"
+      ]
     },
     {
       "id": "kz",
@@ -1147,12 +1084,10 @@
       "name": "Nigeria",
       "nameEn": "Nigeria",
       "total": 8,
-      "before": 7,
+      "before": 8,
       "after": 8,
       "missing": [],
-      "added": [
-        "ng-200"
-      ]
+      "added": []
     },
     {
       "id": "et",
@@ -1246,33 +1181,20 @@
       "name": "Bolivia",
       "nameEn": "Bolivia",
       "total": 5,
-      "before": 0,
+      "before": 5,
       "after": 5,
       "missing": [],
-      "added": [
-        "bo-10",
-        "bo-20",
-        "bo-50",
-        "bo-100",
-        "bo-200"
-      ]
+      "added": []
     },
     {
       "id": "do",
       "name": "República Dominicana",
       "nameEn": "Dominican Republic",
       "total": 6,
-      "before": 0,
+      "before": 6,
       "after": 6,
       "missing": [],
-      "added": [
-        "do-50",
-        "do-100",
-        "do-200",
-        "do-500",
-        "do-1000",
-        "do-2000"
-      ]
+      "added": []
     },
     {
       "id": "hn",
@@ -1391,19 +1313,10 @@
       "name": "Bahamas",
       "nameEn": "Bahamas",
       "total": 8,
-      "before": 0,
+      "before": 8,
       "after": 8,
       "missing": [],
-      "added": [
-        "bs-0.5",
-        "bs-1",
-        "bs-3",
-        "bs-5",
-        "bs-10",
-        "bs-20",
-        "bs-50",
-        "bs-100"
-      ]
+      "added": []
     },
     {
       "id": "bb",
@@ -1890,150 +1803,100 @@
       "name": "Camerún",
       "nameEn": "Cameroon",
       "total": 5,
-      "before": 0,
+      "before": 5,
       "after": 5,
       "missing": [],
-      "added": [
-        "cm-500",
-        "cm-1000",
-        "cm-2000",
-        "cm-5000",
-        "cm-10000"
-      ]
+      "added": []
     },
     {
       "id": "td",
       "name": "Chad",
       "nameEn": "Chad",
       "total": 5,
-      "before": 0,
+      "before": 5,
       "after": 5,
       "missing": [],
-      "added": [
-        "td-500",
-        "td-1000",
-        "td-2000",
-        "td-5000",
-        "td-10000"
-      ]
+      "added": []
     },
     {
       "id": "ga",
       "name": "Gabón",
       "nameEn": "Gabon",
       "total": 5,
-      "before": 0,
+      "before": 5,
       "after": 5,
       "missing": [],
-      "added": [
-        "ga-500",
-        "ga-1000",
-        "ga-2000",
-        "ga-5000",
-        "ga-10000"
-      ]
+      "added": []
     },
     {
       "id": "cg",
       "name": "República del Congo",
       "nameEn": "Republic of the Congo",
       "total": 5,
-      "before": 0,
+      "before": 5,
       "after": 5,
       "missing": [],
-      "added": [
-        "cg-500",
-        "cg-1000",
-        "cg-2000",
-        "cg-5000",
-        "cg-10000"
-      ]
+      "added": []
     },
     {
       "id": "gq",
       "name": "Guinea Ecuatorial",
       "nameEn": "Equatorial Guinea",
       "total": 5,
-      "before": 0,
+      "before": 5,
       "after": 5,
       "missing": [],
-      "added": [
-        "gq-500",
-        "gq-1000",
-        "gq-2000",
-        "gq-5000",
-        "gq-10000"
-      ]
+      "added": []
     },
     {
       "id": "sn",
       "name": "Senegal",
       "nameEn": "Senegal",
       "total": 5,
-      "before": 2,
+      "before": 5,
       "after": 5,
       "missing": [],
-      "added": [
-        "sn-500",
-        "sn-1000",
-        "sn-5000"
-      ]
+      "added": []
     },
     {
       "id": "ci",
       "name": "Costa de Marfil",
       "nameEn": "Côte d’Ivoire",
       "total": 5,
-      "before": 2,
+      "before": 5,
       "after": 5,
       "missing": [],
-      "added": [
-        "ci-500",
-        "ci-1000",
-        "ci-5000"
-      ]
+      "added": []
     },
     {
       "id": "bj",
       "name": "Benín",
       "nameEn": "Benin",
       "total": 5,
-      "before": 2,
+      "before": 5,
       "after": 5,
       "missing": [],
-      "added": [
-        "bj-500",
-        "bj-1000",
-        "bj-5000"
-      ]
+      "added": []
     },
     {
       "id": "tg",
       "name": "Togo",
       "nameEn": "Togo",
       "total": 5,
-      "before": 2,
+      "before": 5,
       "after": 5,
       "missing": [],
-      "added": [
-        "tg-500",
-        "tg-1000",
-        "tg-5000"
-      ]
+      "added": []
     },
     {
       "id": "ml",
       "name": "Malí",
       "nameEn": "Mali",
       "total": 5,
-      "before": 2,
+      "before": 5,
       "after": 5,
       "missing": [],
-      "added": [
-        "ml-500",
-        "ml-1000",
-        "ml-5000"
-      ]
+      "added": []
     },
     {
       "id": "ua",
@@ -2041,45 +1904,17 @@
       "nameEn": "Ukraine",
       "total": 7,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "ua-20",
-          "value": 20,
-          "source": "https://ap-bank.com/en/news/post/yaki-banknoti-ta-moneti-v-obigu"
-        },
-        {
-          "id": "ua-50",
-          "value": 50,
-          "source": "https://ap-bank.com/en/news/post/yaki-banknoti-ta-moneti-v-obigu"
-        },
-        {
-          "id": "ua-100",
-          "value": 100,
-          "source": "https://ap-bank.com/en/news/post/yaki-banknoti-ta-moneti-v-obigu"
-        },
-        {
-          "id": "ua-200",
-          "value": 200,
-          "source": "https://ap-bank.com/en/news/post/yaki-banknoti-ta-moneti-v-obigu"
-        },
-        {
-          "id": "ua-500",
-          "value": 500,
-          "source": "https://ap-bank.com/en/news/post/yaki-banknoti-ta-moneti-v-obigu"
-        },
-        {
-          "id": "ua-1000",
-          "value": 1000,
-          "source": "https://ap-bank.com/en/news/post/yaki-banknoti-ta-moneti-v-obigu"
-        },
-        {
-          "id": "ua-2000",
-          "value": 2000,
-          "source": "https://bank.gov.ua/ua/uah/obig-banknote/2000_2026_2026"
-        }
-      ],
-      "added": []
+      "after": 7,
+      "missing": [],
+      "added": [
+        "ua-20",
+        "ua-50",
+        "ua-100",
+        "ua-200",
+        "ua-500",
+        "ua-1000",
+        "ua-2000"
+      ]
     },
     {
       "id": "kg",
@@ -2509,63 +2344,27 @@
       "nameEn": "Guyana",
       "total": 7,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "gy-20",
-          "value": 20,
-          "source": "https://bankofguyana.org.gy/bog3/core-functions/issuance-of-currency/notes"
-        },
-        {
-          "id": "gy-50",
-          "value": 50,
-          "source": "https://bankofguyana.org.gy/bog3/core-functions/issuance-of-currency/notes"
-        },
-        {
-          "id": "gy-100",
-          "value": 100,
-          "source": "https://bankofguyana.org.gy/bog3/core-functions/issuance-of-currency/notes"
-        },
-        {
-          "id": "gy-500",
-          "value": 500,
-          "source": "https://bankofguyana.org.gy/bog3/core-functions/issuance-of-currency/notes"
-        },
-        {
-          "id": "gy-1000",
-          "value": 1000,
-          "source": "https://bankofguyana.org.gy/bog3/core-functions/issuance-of-currency/notes"
-        },
-        {
-          "id": "gy-2000",
-          "value": 2000,
-          "source": "https://bankofguyana.org.gy/bog3/core-functions/issuance-of-currency/notes"
-        },
-        {
-          "id": "gy-5000",
-          "value": 5000,
-          "source": "https://bankofguyana.org.gy/bog3/core-functions/issuance-of-currency/notes"
-        }
-      ],
-      "added": []
+      "after": 7,
+      "missing": [],
+      "added": [
+        "gy-20",
+        "gy-50",
+        "gy-100",
+        "gy-500",
+        "gy-1000",
+        "gy-2000",
+        "gy-5000"
+      ]
     },
     {
       "id": "sr",
       "name": "Surinam",
       "nameEn": "Suriname",
       "total": 7,
-      "before": 0,
+      "before": 7,
       "after": 7,
       "missing": [],
-      "added": [
-        "sr-5",
-        "sr-10",
-        "sr-20",
-        "sr-50",
-        "sr-100",
-        "sr-200",
-        "sr-500"
-      ]
+      "added": []
     },
     {
       "id": "ht",

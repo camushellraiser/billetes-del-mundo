@@ -7712,6 +7712,312 @@
         "https://www.si.edu/object/50-shillings-kenya-2019%3Anmah_1970111",
         "https://www.banknotes.com/ke.htm"
       ]
+    },
+    "ar-1000": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "José de San Martín",
+          "es": "General que dirigió campañas decisivas para la independencia de Argentina, Chile y Perú.",
+          "en": "General who led decisive campaigns for the independence of Argentina, Chile and Peru.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.bcra.gob.ar/billete-de-1000-jose-de-san-martin-2/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "ar-2000": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Cecilia Grierson",
+          "es": "Médica pionera y primera mujer en obtener el título de médica en Argentina.",
+          "en": "Medical pioneer and the first woman to qualify as a physician in Argentina.",
+          "side": "front"
+        },
+        {
+          "name": "Ramón Carrillo",
+          "es": "Neurocirujano y ministro de Salud que impulsó la medicina preventiva y la atención pública.",
+          "en": "Neurosurgeon and health minister who promoted preventive medicine and public healthcare.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.bcra.gob.ar/billete-de-2000-de-circulacion-2/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "ar-10000": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Manuel Belgrano",
+          "es": "Abogado y dirigente independentista, creador de la bandera argentina.",
+          "en": "Lawyer and independence leader who created the Argentine flag.",
+          "side": "front"
+        },
+        {
+          "name": "María Remedios del Valle",
+          "es": "Afroargentina que participó en la guerra de independencia como combatiente y cuidadora de heridos.",
+          "en": "Afro-Argentine independence fighter who also cared for wounded soldiers.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.bcra.gob.ar/billete-de-10-000-2/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "ar-20000": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Juan Bautista Alberdi",
+          "es": "Jurista y pensador cuyas ideas influyeron en la Constitución argentina de 1853.",
+          "en": "Jurist and political thinker whose ideas influenced Argentina's 1853 constitution.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.bcra.gob.ar/billete-de-20000-2/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "az-1": {
+      "kind": "symbolic",
+      "people": [],
+      "source": "https://www.cbar.az/press-release-2952/information-on-our-national-currency?language=en",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "El diseño se dedica al patrimonio artístico y cultural; los instrumentos musicales tradicionales son parte del motivo, no un retrato personal.",
+      "en": "The design celebrates artistic heritage, including traditional musical instruments, rather than a personal portrait."
+    },
+    "az-5": {
+      "kind": "symbolic",
+      "people": [],
+      "source": "https://www.cbar.az/press-release-2952/information-on-our-national-currency?language=en",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "La temática es la tradición escrita y literaria de Azerbaiyán, en lugar de un personaje retratado.",
+      "en": "The design celebrates Azerbaijan's literary and written heritage rather than a portrait."
+    },
+    "az-10": {
+      "kind": "symbolic",
+      "people": [],
+      "source": "https://www.cbar.az/press-release-2952/information-on-our-national-currency?language=en",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "Los motivos históricos evocan el pasado del país; no se dedica a una persona identificada.",
+      "en": "Historical motifs evoke the country's past rather than an identified individual."
+    },
+    "az-20": {
+      "kind": "symbolic",
+      "people": [],
+      "source": "https://www.cbar.az/press-release-2952/information-on-our-national-currency?language=en",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "La temática se refiere a Karabaj y su patrimonio; el diseño actualizado incorpora la flor khari bulbul como símbolo regional.",
+      "en": "The theme concerns Karabakh and its heritage; the updated design incorporates the khari bulbul flower as a regional symbol.",
+      "additionalSources": [
+        "https://www.cbar.az/press-release-3534/mrkzi-bankin-30-illik-yubileyi-rfsind-qarabag-movzusuna-hsr-olunan-yenilnmis-20-manatliq-pul-nisani-tdavul-buraxildi?language=en"
+      ]
+    },
+    "az-50": {
+      "kind": "symbolic",
+      "people": [],
+      "source": "https://www.cbar.az/press-release-2952/information-on-our-national-currency?language=en",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "El diseño alude a la enseñanza y las aspiraciones de las generaciones futuras, sin un retrato individual principal.",
+      "en": "The design evokes learning and the aspirations of future generations, without a main individual portrait."
+    },
+    "az-100": {
+      "kind": "symbolic",
+      "people": [],
+      "source": "https://www.cbar.az/press-release-2952/information-on-our-national-currency?language=en",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "Los motivos económicos representan el desarrollo nacional; la actualización de 2026 mantiene esta temática.",
+      "en": "Economic motifs represent national development; the 2026 update retains this theme.",
+      "additionalSources": [
+        "https://www.cbar.az/press-release-5456/central-bank-to-issue-upgraded-banknote-into-circulation?language=en"
+      ]
+    },
+    "az-200": {
+      "kind": "architecture",
+      "people": [],
+      "source": "https://www.cbar.az/press-release-2952/information-on-our-national-currency?language=en",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "La arquitectura contemporánea representa la transformación urbana del país, no un personaje histórico.",
+      "en": "Contemporary architecture represents the country's urban transformation rather than a historical figure."
+    },
+    "ua-20": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Iván Frankó",
+          "es": "Escritor, poeta y traductor, figura fundamental de la literatura ucraniana moderna.",
+          "en": "Writer, poet and translator who helped shape modern Ukrainian literature.",
+          "side": "front"
+        }
+      ],
+      "source": "https://bank.gov.ua/admin_uploads/article/New_200_2019_pr_2019-11-26.pdf?v=13",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "ua-50": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Myjailo Hrushevsky",
+          "es": "Historiador y dirigente de la Rada Central durante el proceso de formación de la República Popular Ucraniana.",
+          "en": "Historian and leader of the Central Rada during the formation of the Ukrainian People's Republic.",
+          "side": "front"
+        }
+      ],
+      "source": "https://bank.gov.ua/admin_uploads/article/New_200_2019_pr_2019-11-26.pdf?v=13",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "ua-100": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Tarás Shevchenko",
+          "es": "Poeta y artista del siglo XIX, figura central de la lengua y la identidad cultural ucranianas.",
+          "en": "Nineteenth-century poet and artist central to Ukrainian language and cultural identity.",
+          "side": "front"
+        }
+      ],
+      "source": "https://bank.gov.ua/admin_uploads/article/New_200_2019_pr_2019-11-26.pdf?v=13",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "ua-200": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Lesia Ukrainka",
+          "es": "Poeta y dramaturga que renovó la literatura ucraniana con obras de alcance universal.",
+          "en": "Poet and playwright who renewed Ukrainian literature through works of universal scope.",
+          "side": "front"
+        }
+      ],
+      "source": "https://bank.gov.ua/admin_uploads/article/New_200_2019_pr_2019-11-26.pdf?v=13",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "ua-500": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Hryhorii Skovoroda",
+          "es": "Filósofo y poeta del siglo XVIII conocido por sus reflexiones sobre el autoconocimiento y la libertad interior.",
+          "en": "Eighteenth-century philosopher and poet known for exploring self-knowledge and inner freedom.",
+          "side": "front"
+        }
+      ],
+      "source": "https://bank.gov.ua/admin_uploads/article/New_200_2019_pr_2019-11-26.pdf?v=13",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "ua-1000": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Volodímir Vernadski",
+          "es": "Científico que desarrolló ideas fundamentales sobre la biosfera y contribuyó a fundar la academia científica ucraniana.",
+          "en": "Scientist who advanced the concept of the biosphere and helped establish Ukraine's academy of sciences.",
+          "side": "front"
+        }
+      ],
+      "source": "https://bank.gov.ua/admin_uploads/article/New_200_2019_pr_2019-11-26.pdf?v=13",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "ua-2000": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Vasyl Stus",
+          "es": "Poeta y defensor de los derechos humanos que sufrió prisión bajo el régimen soviético por su activismo y defensa de la cultura ucraniana.",
+          "en": "Poet and human rights advocate imprisoned under Soviet rule for his activism and defence of Ukrainian culture.",
+          "side": "front"
+        }
+      ],
+      "source": "https://dn.gov.ua/en/news/natsionalnyi-bank-ukrainy-vvodyt-banknotu-2000-hryven-iz-vasylem-stusom",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "additionalSources": [
+        "https://www.theibns.org/joomla/index.php?Itemid=51&catid=13&id=1036&option=com_content&view=article",
+        "https://www.reuters.com/business/finance/ukraine-unveils-new-2000-hryvnia-bill-war-drives-demand-cash-2026-07-10/"
+      ]
+    },
+    "gy-20": {
+      "kind": "nature",
+      "people": [],
+      "source": "https://bankofguyana.org.gy/bog3/core-functions/issuance-of-currency/notes",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "Las cataratas Kaieteur representan el patrimonio natural de Guyana; el motivo principal no es un retrato.",
+      "en": "Kaieteur Falls represents Guyana's natural heritage rather than a main portrait."
+    },
+    "gy-50": {
+      "kind": "scene",
+      "people": [],
+      "source": "https://bankofguyana.org.gy/bog3/core-functions/issuance-of-currency/notes",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "El diseño conmemorativo de cincuenta años de independencia representa colectivamente a la población guyanesa, sin identificar a una persona particular.",
+      "en": "The fiftieth independence anniversary design portrays Guyana's people collectively, without identifying a particular individual."
+    },
+    "gy-100": {
+      "kind": "symbolic",
+      "people": [],
+      "source": "https://bankofguyana.org.gy/bog3/core-functions/issuance-of-currency/notes",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "El contorno geográfico de Guyana es un motivo de identidad nacional, en lugar de un retrato individual principal.",
+      "en": "Guyana's geographic outline serves as a national identity motif rather than a main individual portrait."
+    },
+    "gy-500": {
+      "kind": "symbolic",
+      "people": [],
+      "source": "https://bankofguyana.org.gy/bog3/core-functions/issuance-of-currency/notes",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "Los motivos cartográficos y bancarios representan al país y sus instituciones; no se dedica a una figura histórica concreta.",
+      "en": "Map and banking motifs represent the country and its institutions rather than a specific historical figure.",
+      "additionalSources": [
+        "https://www.banknotes.com/gy.htm",
+        "https://bankofguyana.org.gy/bog3/index.php?Itemid=117&id=117&option=com_content&view=article"
+      ]
+    },
+    "gy-1000": {
+      "kind": "architecture",
+      "people": [],
+      "source": "https://bankofguyana.org.gy/bog3/core-functions/issuance-of-currency/notes",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "El mapa nacional y el edificio del Banco de Guyana vinculan el territorio con su institución monetaria; no hay un retrato principal.",
+      "en": "The national map and the Bank of Guyana building link the territory to its monetary institution rather than a main portrait."
+    },
+    "gy-2000": {
+      "kind": "nature",
+      "people": [],
+      "source": "https://bankofguyana.org.gy/bog3/core-functions/issuance-of-currency/notes",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "El jaguar forma parte de la simbología visual de esta emisión de polímero y evoca la fauna del país; no se identifica un personaje principal.",
+      "en": "The jaguar in this polymer issue evokes the country's wildlife; no main individual figure is identified."
+    },
+    "gy-5000": {
+      "kind": "nature",
+      "people": [],
+      "source": "https://bankofguyana.org.gy/bog3/core-functions/issuance-of-currency/notes",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "La selva tropical y las aves del país celebran su riqueza biológica; el diseño no gira en torno a una personalidad histórica.",
+      "en": "Rainforest and bird imagery celebrate the country's biodiversity rather than a historical personality."
     }
   }
 }
