@@ -1,22 +1,22 @@
 {
   "date": "2026-12-01",
-  "version": "2.9.7",
+  "version": "2.9.8",
   "scope": "Coverage and structural validation, not exhaustive independent verification of earlier entries. Regional thematic descriptions count as context, not confirmed individual portrait identities.",
   "before": {
     "total": 738,
-    "withContext": 488,
-    "pending": 250,
-    "completeCountries": 82
+    "withContext": 513,
+    "pending": 225,
+    "completeCountries": 86
   },
   "after": {
     "total": 738,
-    "withContext": 513,
-    "pending": 225,
-    "named": 348,
-    "completeCountries": 86,
-    "countriesWithContext": 87
+    "withContext": 547,
+    "pending": 191,
+    "named": 353,
+    "completeCountries": 92,
+    "countriesWithContext": 93
   },
-  "added": 25,
+  "added": 34,
   "invalidRecords": [],
   "countries": [
     {
@@ -64,15 +64,10 @@
       "name": "Argentina",
       "nameEn": "Argentina",
       "total": 4,
-      "before": 0,
+      "before": 4,
       "after": 4,
       "missing": [],
-      "added": [
-        "ar-1000",
-        "ar-2000",
-        "ar-10000",
-        "ar-20000"
-      ]
+      "added": []
     },
     {
       "id": "cl",
@@ -260,35 +255,15 @@
       "nameEn": "Philippines",
       "total": 5,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "ph-50",
-          "value": 50,
-          "source": "https://www.bsp.gov.ph/SitePages/CoinsAndNotes/CoinsAndNotes.aspx"
-        },
-        {
-          "id": "ph-100",
-          "value": 100,
-          "source": "https://www.bsp.gov.ph/SitePages/CoinsAndNotes/CoinsAndNotes.aspx"
-        },
-        {
-          "id": "ph-200",
-          "value": 200,
-          "source": "https://www.bsp.gov.ph/SitePages/CoinsAndNotes/CoinsAndNotes.aspx"
-        },
-        {
-          "id": "ph-500",
-          "value": 500,
-          "source": "https://www.bsp.gov.ph/SitePages/CoinsAndNotes/CoinsAndNotes.aspx"
-        },
-        {
-          "id": "ph-1000",
-          "value": 1000,
-          "source": "https://www.bsp.gov.ph/SitePages/CoinsAndNotes/CoinsAndNotes.aspx"
-        }
-      ],
-      "added": []
+      "after": 5,
+      "missing": [],
+      "added": [
+        "ph-50",
+        "ph-100",
+        "ph-200",
+        "ph-500",
+        "ph-1000"
+      ]
     },
     {
       "id": "vn",
@@ -336,35 +311,15 @@
       "nameEn": "Egypt",
       "total": 5,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "eg-10",
-          "value": 10,
-          "source": "https://www.cbe.org.eg/en"
-        },
-        {
-          "id": "eg-20",
-          "value": 20,
-          "source": "https://www.cbe.org.eg/en"
-        },
-        {
-          "id": "eg-50",
-          "value": 50,
-          "source": "https://www.cbe.org.eg/en"
-        },
-        {
-          "id": "eg-100",
-          "value": 100,
-          "source": "https://www.cbe.org.eg/en"
-        },
-        {
-          "id": "eg-200",
-          "value": 200,
-          "source": "https://www.cbe.org.eg/en"
-        }
-      ],
-      "added": []
+      "after": 5,
+      "missing": [],
+      "added": [
+        "eg-10",
+        "eg-20",
+        "eg-50",
+        "eg-100",
+        "eg-200"
+      ]
     },
     {
       "id": "ma",
@@ -452,50 +407,18 @@
       "nameEn": "United Arab Emirates",
       "total": 8,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "ae-5",
-          "value": 5,
-          "source": "https://centralbank.ae/en/our-operations/currency-and-coins/circulated-currency/current-banknotes/aed-5-polymer/"
-        },
-        {
-          "id": "ae-10",
-          "value": 10,
-          "source": "https://centralbank.ae/en/our-operations/currency-and-coins/circulated-currency/current-banknotes/aed-10-polymer/"
-        },
-        {
-          "id": "ae-20",
-          "value": 20,
-          "source": "https://centralbank.ae/en/our-operations/currency-and-coins/circulated-currency/current-banknotes/aed-20/"
-        },
-        {
-          "id": "ae-50",
-          "value": 50,
-          "source": "https://centralbank.ae/en/our-operations/currency-and-coins/circulated-currency/current-banknotes/aed-50-polymer/"
-        },
-        {
-          "id": "ae-100",
-          "value": 100,
-          "source": "https://centralbank.ae/en/our-operations/currency-and-coins/circulated-currency/current-banknotes/aed-100-polymer/"
-        },
-        {
-          "id": "ae-200",
-          "value": 200,
-          "source": "https://centralbank.ae/en/our-operations/currency-and-coins/circulated-currency/current-banknotes/aed-200/"
-        },
-        {
-          "id": "ae-500",
-          "value": 500,
-          "source": "https://centralbank.ae/en/our-operations/currency-and-coins/circulated-currency/current-banknotes/aed-500-polymer/"
-        },
-        {
-          "id": "ae-1000",
-          "value": 1000,
-          "source": "https://centralbank.ae/en/our-operations/currency-and-coins/circulated-currency/current-banknotes/aed-1000-polymer/"
-        }
-      ],
-      "added": []
+      "after": 8,
+      "missing": [],
+      "added": [
+        "ae-5",
+        "ae-10",
+        "ae-20",
+        "ae-50",
+        "ae-100",
+        "ae-200",
+        "ae-500",
+        "ae-1000"
+      ]
     },
     {
       "id": "sa",
@@ -593,40 +516,16 @@
       "nameEn": "Uganda",
       "total": 6,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "ug-1000",
-          "value": 1000,
-          "source": "https://www.bou.or.ug/"
-        },
-        {
-          "id": "ug-2000",
-          "value": 2000,
-          "source": "https://www.bou.or.ug/"
-        },
-        {
-          "id": "ug-5000",
-          "value": 5000,
-          "source": "https://www.bou.or.ug/"
-        },
-        {
-          "id": "ug-10000",
-          "value": 10000,
-          "source": "https://www.bou.or.ug/"
-        },
-        {
-          "id": "ug-20000",
-          "value": 20000,
-          "source": "https://www.bou.or.ug/"
-        },
-        {
-          "id": "ug-50000",
-          "value": 50000,
-          "source": "https://www.bou.or.ug/"
-        }
-      ],
-      "added": []
+      "after": 6,
+      "missing": [],
+      "added": [
+        "ug-1000",
+        "ug-2000",
+        "ug-5000",
+        "ug-10000",
+        "ug-20000",
+        "ug-50000"
+      ]
     },
     {
       "id": "zm",
@@ -634,40 +533,16 @@
       "nameEn": "Zambia",
       "total": 6,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "zm-10",
-          "value": 10,
-          "source": "https://www.boz.zm/currency/currency-family"
-        },
-        {
-          "id": "zm-20",
-          "value": 20,
-          "source": "https://www.boz.zm/currency/currency-family"
-        },
-        {
-          "id": "zm-50",
-          "value": 50,
-          "source": "https://www.boz.zm/currency/currency-family"
-        },
-        {
-          "id": "zm-100",
-          "value": 100,
-          "source": "https://www.boz.zm/currency/currency-family"
-        },
-        {
-          "id": "zm-200",
-          "value": 200,
-          "source": "https://www.boz.zm/currency/currency-family"
-        },
-        {
-          "id": "zm-500",
-          "value": 500,
-          "source": "https://www.boz.zm/currency/currency-family"
-        }
-      ],
-      "added": []
+      "after": 6,
+      "missing": [],
+      "added": [
+        "zm-10",
+        "zm-20",
+        "zm-50",
+        "zm-100",
+        "zm-200",
+        "zm-500"
+      ]
     },
     {
       "id": "rw",
@@ -675,30 +550,14 @@
       "nameEn": "Rwanda",
       "total": 4,
       "before": 0,
-      "after": 0,
-      "missing": [
-        {
-          "id": "rw-500",
-          "value": 500,
-          "source": "https://www.bnr.rw/"
-        },
-        {
-          "id": "rw-1000",
-          "value": 1000,
-          "source": "https://www.bnr.rw/"
-        },
-        {
-          "id": "rw-2000",
-          "value": 2000,
-          "source": "https://www.bnr.rw/"
-        },
-        {
-          "id": "rw-5000",
-          "value": 5000,
-          "source": "https://www.bnr.rw/"
-        }
-      ],
-      "added": []
+      "after": 4,
+      "missing": [],
+      "added": [
+        "rw-500",
+        "rw-1000",
+        "rw-2000",
+        "rw-5000"
+      ]
     },
     {
       "id": "gt",
@@ -918,18 +777,10 @@
       "name": "Azerbaiyán",
       "nameEn": "Azerbaijan",
       "total": 7,
-      "before": 0,
+      "before": 7,
       "after": 7,
       "missing": [],
-      "added": [
-        "az-1",
-        "az-5",
-        "az-10",
-        "az-20",
-        "az-50",
-        "az-100",
-        "az-200"
-      ]
+      "added": []
     },
     {
       "id": "kz",
@@ -1903,18 +1754,10 @@
       "name": "Ucrania",
       "nameEn": "Ukraine",
       "total": 7,
-      "before": 0,
+      "before": 7,
       "after": 7,
       "missing": [],
-      "added": [
-        "ua-20",
-        "ua-50",
-        "ua-100",
-        "ua-200",
-        "ua-500",
-        "ua-1000",
-        "ua-2000"
-      ]
+      "added": []
     },
     {
       "id": "kg",
@@ -2343,18 +2186,10 @@
       "name": "Guyana",
       "nameEn": "Guyana",
       "total": 7,
-      "before": 0,
+      "before": 7,
       "after": 7,
       "missing": [],
-      "added": [
-        "gy-20",
-        "gy-50",
-        "gy-100",
-        "gy-500",
-        "gy-1000",
-        "gy-2000",
-        "gy-5000"
-      ]
+      "added": []
     },
     {
       "id": "sr",

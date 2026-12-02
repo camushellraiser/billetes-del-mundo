@@ -8018,6 +8018,406 @@
       "reviewedAt": "2026-12-01",
       "es": "La selva tropical y las aves del país celebran su riqueza biológica; el diseño no gira en torno a una personalidad histórica.",
       "en": "Rainforest and bird imagery celebrate the country's biodiversity rather than a historical personality."
+    },
+    "ph-50": {
+      "kind": "nature",
+      "people": [],
+      "source": "https://www.bsp.gov.ph/SitePages/CoinsAndNotes/PolymerBanknote.aspx",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "El gato leopardo de Visayas, un felino silvestre de las islas centrales, representa la biodiversidad filipina. Al reverso aparecen el lago Taal y el pez maliputo.",
+      "en": "The Visayan leopard cat, a wild feline of the central islands, represents Philippine biodiversity. Lake Taal and the maliputo fish appear on the reverse."
+    },
+    "ph-100": {
+      "kind": "nature",
+      "people": [],
+      "source": "https://www.bsp.gov.ph/SitePages/CoinsAndNotes/PolymerBanknote.aspx",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "El faisán espolonero de Palawan es un ave endémica de esa isla. El reverso combina el volcán Mayón y el tiburón ballena.",
+      "en": "The Palawan peacock-pheasant is endemic to that island. The reverse combines Mayon Volcano and the whale shark."
+    },
+    "ph-500": {
+      "kind": "nature",
+      "people": [],
+      "source": "https://www.bsp.gov.ph/SitePages/CoinsAndNotes/PolymerBanknote.aspx",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "El ciervo moteado de Visayas, especie amenazada de las islas filipinas, sustituye a los retratos históricos en esta emisión. El reverso muestra el río subterráneo de Puerto Princesa.",
+      "en": "The endangered Visayan spotted deer replaces historical portraits in this issue. The reverse depicts the Puerto Princesa underground river."
+    },
+    "ph-1000": {
+      "kind": "nature",
+      "people": [],
+      "source": "https://www.bsp.gov.ph/SitePages/CoinsAndNotes/PolymerBanknote.aspx",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "El águila filipina, ave nacional y especie amenazada, protagoniza el anverso. Los arrecifes de Tubbataha y la perla del mar del Sur aparecen al reverso.",
+      "en": "The endangered Philippine eagle, the national bird, dominates the front. Tubbataha Reefs and a South Sea pearl appear on the reverse."
+    },
+    "ph-200": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Diosdado Macapagal",
+          "es": "Presidente de Filipinas de 1961 a 1965, impulsó la reforma agraria y el reconocimiento del 12 de junio como fecha de la independencia nacional.",
+          "en": "President of the Philippines from 1961 to 1965, he promoted land reform and the recognition of June 12 as national independence day.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.bsp.gov.ph/SitePages/CoinsAndNotes/NewGenerationCurrencyBanknotes.aspx",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "eg-10": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Hatshepsut",
+          "es": "Faraona de la dinastía XVIII que gobernó en el siglo XV a. C. y promovió expediciones comerciales y grandes proyectos arquitectónicos. Su estatua aparece al reverso.",
+          "en": "Eighteenth-dynasty pharaoh who ruled in the fifteenth century BCE, promoting trade expeditions and major building projects. Her statue appears on the reverse.",
+          "side": "back"
+        }
+      ],
+      "source": "https://www.thearif.com/collection/ten-egyptian-pounds-banknote",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-12-01",
+      "additionalSources": [
+        "https://www.cbe.org.eg/en/banknote/printing-house/current-denominations"
+      ]
+    },
+    "eg-20": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Cleopatra",
+          "es": "Última soberana de la dinastía ptolemaica, gobernó Egipto durante su confrontación política con Roma. El reverso contiene una representación escultórica de la reina identificada así por el banco central.",
+          "en": "Last sovereign of the Ptolemaic dynasty, she ruled Egypt during its political confrontation with Rome. The central bank identifies a sculptural depiction of the queen on the reverse.",
+          "side": "back"
+        }
+      ],
+      "source": "https://www.cbe.org.eg/en/news-publications/news/2023/06/20/07/54/the-central-bank-of-egypt-issues-the-new-20-pound-polymer-banknote",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "eg-50": {
+      "kind": "architecture",
+      "people": [],
+      "source": "https://www.banknotes.com/eg.htm",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "La mezquita de Abu Hariba y el templo de Edfu enlazan el legado islámico con la arquitectura religiosa del antiguo Egipto. No hay retrato personal principal.",
+      "en": "Abu Hariba Mosque and the Temple of Edfu connect Islamic heritage with ancient Egyptian religious architecture. There is no main personal portrait.",
+      "additionalSources": [
+        "https://www.cbe.org.eg/en/banknote/printing-house/current-denominations"
+      ]
+    },
+    "eg-100": {
+      "kind": "architecture",
+      "people": [],
+      "source": "https://www.banknotes.com/eg.htm",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "La mezquita del sultán Hassan de El Cairo y la Gran Esfinge de Guiza representan dos épocas de la arquitectura monumental egipcia. La esfinge es una escultura, no un retrato moderno identificado.",
+      "en": "Cairo's Sultan Hassan Mosque and the Great Sphinx of Giza represent two eras of Egyptian monumental architecture. The sphinx is a sculpture, not an identified modern portrait.",
+      "additionalSources": [
+        "https://www.cbe.org.eg/en/banknote/printing-house/current-denominations"
+      ]
+    },
+    "eg-200": {
+      "kind": "scene",
+      "people": [],
+      "source": "https://en.numista.com/207260",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "La mezquita de Qani-Bay figura al anverso y la escultura del Escriba sentado al reverso. El escriba representa el prestigio de la escritura en el antiguo Egipto; no se conoce su identidad personal.",
+      "en": "The Qani-Bay Mosque appears on the front and the Seated Scribe sculpture on the reverse. The scribe evokes the prestige of literacy in ancient Egypt; his personal identity is unknown.",
+      "additionalSources": [
+        "https://www.cbe.org.eg/en/banknote/printing-house/current-denominations"
+      ]
+    },
+    "ae-5": {
+      "kind": "architecture",
+      "people": [],
+      "source": "https://centralbank.ae/en/our-operations/currency-and-coins/circulated-currency/current-banknotes/aed-5-polymer/",
+      "basis": "existing_catalogue",
+      "reviewedAt": "2026-12-01",
+      "es": "Los fuertes de Ajmán y Dhayah evocan la arquitectura defensiva y el patrimonio de los emiratos. El diseño principal no muestra a una persona.",
+      "en": "Ajman and Dhayah forts evoke the defensive architecture and heritage of the emirates. No person is the main subject.",
+      "additionalSources": [
+        "https://centralbank.ae/en/our-operations/currency-and-coins/circulated-currency/"
+      ]
+    },
+    "ae-10": {
+      "kind": "architecture",
+      "people": [],
+      "source": "https://centralbank.ae/en/our-operations/currency-and-coins/circulated-currency/current-banknotes/aed-10-polymer/",
+      "basis": "existing_catalogue",
+      "reviewedAt": "2026-12-01",
+      "es": "La Gran Mezquita Sheikh Zayed y el anfiteatro de Khor Fakkan representan la arquitectura religiosa y cultural. El nombre de la mezquita no significa que se retrate al gobernante.",
+      "en": "The Sheikh Zayed Grand Mosque and Khor Fakkan amphitheatre represent religious and cultural architecture. The mosque's name does not mean the ruler is portrayed.",
+      "additionalSources": [
+        "https://centralbank.ae/en/our-operations/currency-and-coins/circulated-currency/"
+      ]
+    },
+    "ae-20": {
+      "kind": "architecture",
+      "people": [],
+      "source": "https://centralbank.ae/en/our-operations/currency-and-coins/circulated-currency/current-banknotes/aed-20/",
+      "basis": "existing_catalogue",
+      "reviewedAt": "2026-12-01",
+      "es": "El club de golf y yates de Dubái y la embarcación tradicional relacionan la vida urbana moderna con la historia marítima del país.",
+      "en": "Dubai's golf and yacht club and the traditional boat connect modern urban life with the country's maritime past.",
+      "additionalSources": [
+        "https://centralbank.ae/en/our-operations/currency-and-coins/circulated-currency/"
+      ]
+    },
+    "ae-100": {
+      "kind": "architecture",
+      "people": [],
+      "source": "https://centralbank.ae/en/our-operations/currency-and-coins/circulated-currency/current-banknotes/aed-100-polymer/",
+      "basis": "existing_catalogue",
+      "reviewedAt": "2026-12-01",
+      "es": "El fuerte nacional de Umm Al Quwain, el ferrocarril Etihad Rail y el puerto de Fujairah simbolizan el patrimonio y la infraestructura moderna.",
+      "en": "Umm Al Quwain's national fort, Etihad Rail and Fujairah's port symbolize heritage and modern infrastructure.",
+      "additionalSources": [
+        "https://centralbank.ae/en/our-operations/currency-and-coins/circulated-currency/"
+      ]
+    },
+    "ae-200": {
+      "kind": "architecture",
+      "people": [],
+      "source": "https://centralbank.ae/en/our-operations/currency-and-coins/circulated-currency/current-banknotes/aed-200/",
+      "basis": "existing_catalogue",
+      "reviewedAt": "2026-12-01",
+      "es": "Los edificios judicial y del banco central representan las instituciones civiles y monetarias del Estado; no constituyen retratos de gobernantes.",
+      "en": "The judicial and central bank buildings represent the state's civil and monetary institutions, rather than portraits of rulers.",
+      "additionalSources": [
+        "https://centralbank.ae/en/our-operations/currency-and-coins/circulated-currency/"
+      ]
+    },
+    "ae-500": {
+      "kind": "architecture",
+      "people": [],
+      "source": "https://centralbank.ae/en/our-operations/currency-and-coins/circulated-currency/current-banknotes/aed-500-polymer/",
+      "basis": "existing_catalogue",
+      "reviewedAt": "2026-12-01",
+      "es": "El pabellón Terra, el Museo del Futuro y el Burj Khalifa evocan sostenibilidad, innovación y transformación urbana.",
+      "en": "The Terra pavilion, Museum of the Future and Burj Khalifa evoke sustainability, innovation and urban transformation.",
+      "additionalSources": [
+        "https://centralbank.ae/en/our-operations/currency-and-coins/circulated-currency/"
+      ]
+    },
+    "ae-50": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Zayed bin Sultan Al Nahyan",
+          "es": "Fundador y primer presidente de los Emiratos Árabes Unidos (1971–2004). El diseño recuerda la creación de la federación y muestra también a sus fundadores en una escena colectiva.",
+          "en": "Founder and first president of the United Arab Emirates (1971–2004). The design commemorates federation and also depicts its founding leaders in a group scene.",
+          "side": "front"
+        }
+      ],
+      "source": "https://centralbank.ae/en/our-operations/currency-and-coins/circulated-currency/current-banknotes/aed-50-polymer/",
+      "basis": "issuer_reference",
+      "reviewedAt": "2026-12-01"
+    },
+    "ae-1000": {
+      "kind": "named",
+      "people": [
+        {
+          "name": "Zayed bin Sultan Al Nahyan",
+          "es": "Primer presidente de los Emiratos Árabes Unidos. Su imagen se vincula con las aspiraciones científicas del país, incluida la misión Hope a Marte.",
+          "en": "First president of the United Arab Emirates. His image is linked to the country's scientific ambitions, including the Hope mission to Mars.",
+          "side": "front"
+        }
+      ],
+      "source": "https://www.wam.ae/en/details/1395303107874",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-12-01",
+      "additionalSources": [
+        "https://centralbank.ae/en/our-operations/currency-and-coins/circulated-currency/"
+      ]
+    },
+    "ug-1000": {
+      "kind": "symbolic",
+      "people": [],
+      "source": "https://joepsysky.com/Money/banknotes.php?cn=ugn",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "El arte rupestre de Nyero y los antílopes recuerdan la historia y la fauna de Uganda. La serie incluye un perfil con tocado karimojong, sin identificación nominal confirmada.",
+      "en": "Nyero rock art and antelopes evoke Uganda's history and wildlife. The series includes a profile wearing a Karimojong headdress, with no confirmed personal name.",
+      "additionalSources": [
+        "https://www.theibns.org/joomla/index.php?Itemid=43&catid=20&id=243:banknote-of-2010&option=com_content&view=article"
+      ]
+    },
+    "ug-2000": {
+      "kind": "symbolic",
+      "people": [],
+      "source": "https://joepsysky.com/Money/banknotes.php?cn=ugn",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "El monumento a la exploración de las fuentes del Nilo en Jinja y los peces recuerdan la importancia del río. La serie incluye un perfil con tocado karimojong, sin identificación nominal confirmada.",
+      "en": "The monument to exploration of the Nile's source in Jinja and fish evoke the river's importance. The series includes a profile wearing a Karimojong headdress, with no confirmed personal name.",
+      "additionalSources": [
+        "https://www.theibns.org/joomla/index.php?Itemid=43&catid=20&id=243:banknote-of-2010&option=com_content&view=article"
+      ]
+    },
+    "ug-5000": {
+      "kind": "symbolic",
+      "people": [],
+      "source": "https://joepsysky.com/Money/banknotes.php?cn=ugn",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "El memorial de la Segunda Guerra Mundial en Kampala y las aves tejedoras relacionan la memoria colectiva con la naturaleza. La serie incluye un perfil con tocado karimojong, sin identificación nominal confirmada.",
+      "en": "Kampala's Second World War memorial and weaver birds connect collective memory with nature. The series includes a profile wearing a Karimojong headdress, with no confirmed personal name.",
+      "additionalSources": [
+        "https://www.theibns.org/joomla/index.php?Itemid=43&catid=20&id=243:banknote-of-2010&option=com_content&view=article"
+      ]
+    },
+    "ug-10000": {
+      "kind": "symbolic",
+      "people": [],
+      "source": "https://joepsysky.com/Money/banknotes.php?cn=ugn",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "El Monumento a la Independencia, una cascada y los plataneros vinculan la emancipación nacional con el paisaje agrícola. La serie incluye un perfil con tocado karimojong, sin identificación nominal confirmada.",
+      "en": "The Independence Monument, a waterfall and banana plants connect national emancipation with the agricultural landscape. The series includes a profile wearing a Karimojong headdress, with no confirmed personal name.",
+      "additionalSources": [
+        "https://www.theibns.org/joomla/index.php?Itemid=43&catid=20&id=243:banknote-of-2010&option=com_content&view=article"
+      ]
+    },
+    "ug-20000": {
+      "kind": "symbolic",
+      "people": [],
+      "source": "https://joepsysky.com/Money/banknotes.php?cn=ugn",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "El Monumento del Centenario de Kampala y los búfalos evocan la historia urbana y la fauna del país. La serie incluye un perfil con tocado karimojong, sin identificación nominal confirmada.",
+      "en": "Kampala's Centenary Monument and buffalo evoke urban history and the country's wildlife. The series includes a profile wearing a Karimojong headdress, with no confirmed personal name.",
+      "additionalSources": [
+        "https://www.theibns.org/joomla/index.php?Itemid=43&catid=20&id=243:banknote-of-2010&option=com_content&view=article"
+      ]
+    },
+    "ug-50000": {
+      "kind": "symbolic",
+      "people": [],
+      "source": "https://joepsysky.com/Money/banknotes.php?cn=ugn",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "El monumento de la Commonwealth y los gorilas representan la historia institucional y la conservación de la fauna. La serie incluye un perfil con tocado karimojong, sin identificación nominal confirmada.",
+      "en": "The Commonwealth monument and gorillas represent institutional history and wildlife conservation. The series includes a profile wearing a Karimojong headdress, with no confirmed personal name.",
+      "additionalSources": [
+        "https://www.theibns.org/joomla/index.php?Itemid=43&catid=20&id=243:banknote-of-2010&option=com_content&view=article"
+      ]
+    },
+    "zm-10": {
+      "kind": "nature",
+      "people": [],
+      "source": "https://www.boz.zm/currency/currency-family",
+      "basis": "existing_catalogue",
+      "reviewedAt": "2026-12-01",
+      "es": "El águila pescadora africana es el motivo común de la familia Heritage de 2025, sin retrato humano principal. La presa Kariba alude a la generación hidroeléctrica.",
+      "en": "The African fish eagle is the shared subject of the 2025 Heritage family, without a main human portrait. Kariba Dam evokes hydroelectric power generation.",
+      "additionalSources": [
+        "https://www.cranecurrency.com/news-insights/interview-with-angela-chileshe-director-banking-and-currency-bank-of-zambia/"
+      ]
+    },
+    "zm-20": {
+      "kind": "nature",
+      "people": [],
+      "source": "https://www.boz.zm/currency/currency-family",
+      "basis": "existing_catalogue",
+      "reviewedAt": "2026-12-01",
+      "es": "El águila pescadora africana es el motivo común de la familia Heritage de 2025, sin retrato humano principal. La agricultura representa el trabajo productivo y la seguridad alimentaria.",
+      "en": "The African fish eagle is the shared subject of the 2025 Heritage family, without a main human portrait. Agriculture represents productive work and food security.",
+      "additionalSources": [
+        "https://www.cranecurrency.com/news-insights/interview-with-angela-chileshe-director-banking-and-currency-bank-of-zambia/"
+      ]
+    },
+    "zm-50": {
+      "kind": "nature",
+      "people": [],
+      "source": "https://www.boz.zm/currency/currency-family",
+      "basis": "existing_catalogue",
+      "reviewedAt": "2026-12-01",
+      "es": "El águila pescadora africana es el motivo común de la familia Heritage de 2025, sin retrato humano principal. La minería evoca una actividad económica central del país.",
+      "en": "The African fish eagle is the shared subject of the 2025 Heritage family, without a main human portrait. Mining evokes a major national economic activity.",
+      "additionalSources": [
+        "https://www.cranecurrency.com/news-insights/interview-with-angela-chileshe-director-banking-and-currency-bank-of-zambia/"
+      ]
+    },
+    "zm-100": {
+      "kind": "nature",
+      "people": [],
+      "source": "https://www.boz.zm/currency/currency-family",
+      "basis": "existing_catalogue",
+      "reviewedAt": "2026-12-01",
+      "es": "El águila pescadora africana es el motivo común de la familia Heritage de 2025, sin retrato humano principal. Las cataratas Victoria representan el patrimonio paisajístico y turístico.",
+      "en": "The African fish eagle is the shared subject of the 2025 Heritage family, without a main human portrait. Victoria Falls represents scenic heritage and tourism.",
+      "additionalSources": [
+        "https://www.cranecurrency.com/news-insights/interview-with-angela-chileshe-director-banking-and-currency-bank-of-zambia/"
+      ]
+    },
+    "zm-200": {
+      "kind": "nature",
+      "people": [],
+      "source": "https://www.boz.zm/currency/currency-family",
+      "basis": "existing_catalogue",
+      "reviewedAt": "2026-12-01",
+      "es": "El águila pescadora africana es el motivo común de la familia Heritage de 2025, sin retrato humano principal. El puente Kazungula alude a la conectividad y al comercio regional.",
+      "en": "The African fish eagle is the shared subject of the 2025 Heritage family, without a main human portrait. Kazungula Bridge evokes connectivity and regional trade.",
+      "additionalSources": [
+        "https://www.cranecurrency.com/news-insights/interview-with-angela-chileshe-director-banking-and-currency-bank-of-zambia/"
+      ]
+    },
+    "zm-500": {
+      "kind": "nature",
+      "people": [],
+      "source": "https://www.boz.zm/currency/currency-family",
+      "basis": "existing_catalogue",
+      "reviewedAt": "2026-12-01",
+      "es": "El águila pescadora africana es el motivo común de la familia Heritage de 2025, sin retrato humano principal. El edificio del banco central representa la institucionalidad monetaria.",
+      "en": "The African fish eagle is the shared subject of the 2025 Heritage family, without a main human portrait. The central bank building represents the country's monetary institution.",
+      "additionalSources": [
+        "https://www.cranecurrency.com/news-insights/interview-with-angela-chileshe-director-banking-and-currency-bank-of-zambia/"
+      ]
+    },
+    "rw-500": {
+      "kind": "scene",
+      "people": [],
+      "source": "https://www.realbanknotes.com/collection-country/1750-Africa-222-Rwanda",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "El puente colgante representa el entorno natural y la conexión entre comunidades. Los estudiantes con computadoras evocan la educación; no se identifican personas concretas.",
+      "en": "The suspension bridge evokes the natural environment and links between communities. Students with computers evoke education; no specific people are identified."
+    },
+    "rw-1000": {
+      "kind": "architecture",
+      "people": [],
+      "source": "https://www.realbanknotes.com/collection-country/1750-Africa-222-Rwanda",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "Los edificios del museo nacional de Butare representan la conservación del patrimonio; el mono dorado al reverso evoca la fauna de los bosques montanos.",
+      "en": "The national museum buildings in Butare represent heritage preservation; the golden monkey on the reverse evokes mountain forest wildlife."
+    },
+    "rw-2000": {
+      "kind": "nature",
+      "people": [],
+      "source": "https://platform.keesingtechnologies.com/rwandas-new-2000-rwf-and-5000-rwf-banknotes/",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "El lago Kivu y los granos de café representan el paisaje y una actividad agrícola de importancia económica; no hay retrato principal.",
+      "en": "Lake Kivu and coffee beans represent the landscape and an economically important crop; there is no main portrait."
+    },
+    "rw-5000": {
+      "kind": "architecture",
+      "people": [],
+      "source": "https://platform.keesingtechnologies.com/rwandas-new-2000-rwf-and-5000-rwf-banknotes/",
+      "basis": "secondary_reference",
+      "reviewedAt": "2026-12-01",
+      "es": "El centro de convenciones de Kigali refleja la modernización del país y la cestería del reverso preserva la memoria de los oficios tradicionales.",
+      "en": "The Kigali convention centre reflects modernization while the baskets on the reverse evoke traditional crafts."
     }
   }
 }

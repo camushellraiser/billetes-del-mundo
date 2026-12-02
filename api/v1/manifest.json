@@ -1,6 +1,6 @@
 {
   "name": "Billetes del Mundo",
-  "version": "2.9.7",
+  "version": "2.9.8",
   "lastReviewed": "2026-12-01",
   "countryCount": 120,
   "banknoteCount": 738,
@@ -167,10 +167,10 @@
     "notesWithEnrichedData": 94,
     "map": "Natural Earth low resolution, simplified Robinson projection",
     "portraitSectionNotes": 738,
-    "portraitContextNotes": 513,
-    "namedPortraitNotes": 348,
-    "portraitContextCountries": 87,
-    "portraitContextPending": 225,
+    "portraitContextNotes": 547,
+    "namedPortraitNotes": 353,
+    "portraitContextCountries": 93,
+    "portraitContextPending": 191,
     "portraitAudit": "./api/v1/portrait-audit.json"
   },
   "uiPolish": {
