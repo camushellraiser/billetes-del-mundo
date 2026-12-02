@@ -1,6 +1,6 @@
 {
   "name": "Billetes del Mundo",
-  "version": "2.9.8",
+  "version": "2.9.9",
   "lastReviewed": "2026-12-01",
   "countryCount": 120,
   "banknoteCount": 738,
@@ -177,5 +177,15 @@
     "localizedScrollHint": true,
     "protectedCoverageBadge": true,
     "adjustedCoverPlacement": true
+  },
+  "latestImageCorrection": {
+    "country": "ca",
+    "replacedPairs": 4,
+    "reviewedPairs": 5,
+    "source": "Bank of Canada",
+    "sourceAlreadyMarkedPairs": 4,
+    "retainedAngledPair": 1,
+    "browserTested": false,
+    "report": "docs/photo-completion-v2.9.9.md"
   }
 }

@@ -366,14 +366,31 @@
     "series": "Serie Frontier (diseño vigente en 2026)",
     "seriesEn": "Frontiers series (current design in 2026)",
     "photos": {
-      "front": "https://live.staticflickr.com/65535/53474548539_5f4a41dcb5.jpg",
-      "back": "https://live.staticflickr.com/65535/53473343612_79996bd461.jpg",
+      "front": "https://www.bankofcanada.ca/wp-content/uploads/2015/09/5_front.png",
+      "back": "https://www.bankofcanada.ca/wp-content/uploads/2015/09/5_back.png",
       "verified": true,
       "provider": "Bank of Canada",
-      "sourcePage": "https://www.bankofcanada.ca/banknotes/using-bank-note-images/bank-notes-multimedia/",
-      "license": "Non-commercial reproduction permitted without prior permission for gallery photographs; retain accurate, unaltered images, cite 'Source: Bank of Canada', no implied endorsement",
+      "sourcePage": "https://www.bankofcanada.ca/banknotes/5-polymer-note-security-features/5-polymer-note-design-elements/",
+      "display": "individual_images",
+      "sourceType": "official_reference",
       "licenseUrl": "https://www.bankofcanada.ca/banknotes/using-bank-note-images/",
-      "requiresSpecimen": true
+      "requiresSpecimen": false,
+      "specimenInSource": true,
+      "visualReview": {
+        "date": "2026-12-01",
+        "front": "confirmed_source_image",
+        "back": "confirmed_source_image"
+      },
+      "sourceDimensions": {
+        "front": [
+          1000,
+          458
+        ],
+        "back": [
+          1000,
+          458
+        ]
+      }
     },
     "imageStatus": "curated",
     "officialPage": "https://www.bankofcanada.ca/banknotes/5-polymer-note-security-features/",
@@ -381,10 +398,19 @@
     "backDescription": "El reverso representa el canadarm2 y la estación espacial internacional.",
     "frontDescriptionEn": "The front features Sir Wilfrid Laurier.",
     "backDescriptionEn": "The reverse shows canadarm2 and the international space station.",
-    "reviewedAt": "2026-11-24",
+    "reviewedAt": "2026-12-01",
     "photoSources": {
-      "front": "https://www.flickr.com/photos/bankofcanada/53474548539/",
-      "back": "https://www.flickr.com/photos/bankofcanada/53473343612/"
+      "front": "https://www.bankofcanada.ca/banknotes/5-polymer-note-security-features/5-polymer-note-design-elements/",
+      "back": "https://www.bankofcanada.ca/banknotes/5-polymer-note-security-features/5-polymer-note-design-elements/"
+    },
+    "previousPhotoReferences": {
+      "front": "https://live.staticflickr.com/65535/53474548539_5f4a41dcb5.jpg",
+      "back": "https://live.staticflickr.com/65535/53473343612_79996bd461.jpg",
+      "sourcePage": "https://www.bankofcanada.ca/banknotes/using-bank-note-images/bank-notes-multimedia/",
+      "photoSources": {
+        "front": "https://www.flickr.com/photos/bankofcanada/53474548539/",
+        "back": "https://www.flickr.com/photos/bankofcanada/53473343612/"
+      }
     }
   },
   {
@@ -392,7 +418,7 @@
     "countryId": "ca",
     "value": 10,
     "series": "Billete vertical de 2018",
-    "seriesEn": "Billete vertical de 2018",
+    "seriesEn": "Vertical 2018 banknote",
     "photos": {
       "front": "https://www.bankofcanada.ca/wp-content/uploads/2018/01/196440.png",
       "back": "https://www.bankofcanada.ca/wp-content/uploads/2018/01/196441.png",
@@ -400,13 +426,15 @@
       "provider": "Bank of Canada",
       "sourcePage": "https://www.bankofcanada.ca/banknotes/vertical-10-note-security-features/",
       "display": "individual_images",
-      "requiresSpecimen": true,
+      "requiresSpecimen": false,
       "sourceType": "official_reference",
       "visualReview": {
-        "date": "2026-11-24",
+        "date": "2026-12-01",
         "front": "confirmed_source_image",
         "back": "confirmed_source_image"
-      }
+      },
+      "sourcePresentation": "official_angled_view",
+      "licenseUrl": "https://www.bankofcanada.ca/banknotes/using-bank-note-images/"
     },
     "imageStatus": "curated",
     "officialPage": "https://www.bankofcanada.ca/banknotes/vertical-10-note-security-features/",
@@ -414,9 +442,13 @@
     "backDescription": "El reverso representa el museo canadiense para los derechos humanos.",
     "frontDescriptionEn": "The front features Viola Desmond.",
     "backDescriptionEn": "The reverse shows the canadian museum for human rights.",
-    "reviewedAt": "2026-11-24",
+    "reviewedAt": "2026-12-01",
     "fact": "Billete vertical de Viola Desmond de 2018. No confundir con el billete horizontal de $10 de 2013.",
-    "factEn": "2018 vertical Viola Desmond note, not the superseded 2013 horizontal $10 design."
+    "factEn": "2018 vertical Viola Desmond note, not the superseded 2013 horizontal $10 design.",
+    "photoSources": {
+      "front": "https://www.bankofcanada.ca/banknotes/vertical-10-note-security-features/",
+      "back": "https://www.bankofcanada.ca/banknotes/vertical-10-note-security-features/"
+    }
   },
   {
     "id": "ca-20",
@@ -425,14 +457,31 @@
     "series": "Serie Frontier (diseño vigente en 2026)",
     "seriesEn": "Frontiers series (current design in 2026)",
     "photos": {
-      "front": "https://live.staticflickr.com/65535/53480799578_6b03c8006e.jpg",
-      "back": "https://live.staticflickr.com/65535/53481066225_e0a37b78c5.jpg",
+      "front": "https://www.bankofcanada.ca/wp-content/uploads/2015/09/20_front.png",
+      "back": "https://www.bankofcanada.ca/wp-content/uploads/2015/09/20_back.png",
       "verified": true,
       "provider": "Bank of Canada",
-      "sourcePage": "https://www.bankofcanada.ca/banknotes/using-bank-note-images/bank-notes-multimedia/",
-      "license": "Non-commercial reproduction permitted without prior permission for gallery photographs; retain accurate, unaltered images, cite 'Source: Bank of Canada', no implied endorsement",
+      "sourcePage": "https://www.bankofcanada.ca/banknotes/20-polymer-note-security-features/20-polymer-note-design-elements/",
+      "display": "individual_images",
+      "sourceType": "official_reference",
       "licenseUrl": "https://www.bankofcanada.ca/banknotes/using-bank-note-images/",
-      "requiresSpecimen": true
+      "requiresSpecimen": false,
+      "specimenInSource": true,
+      "visualReview": {
+        "date": "2026-12-01",
+        "front": "confirmed_source_image",
+        "back": "confirmed_source_image"
+      },
+      "sourceDimensions": {
+        "front": [
+          1000,
+          458
+        ],
+        "back": [
+          1000,
+          458
+        ]
+      }
     },
     "imageStatus": "curated",
     "officialPage": "https://www.bankofcanada.ca/banknotes/20-polymer-note-security-features/",
@@ -440,10 +489,19 @@
     "backDescription": "El reverso representa el monumento de vimy, homenaje a soldados canadienses.",
     "frontDescriptionEn": "The front features Queen Elizabeth II.",
     "backDescriptionEn": "The reverse shows the canadian national vimy memorial.",
-    "reviewedAt": "2026-11-24",
+    "reviewedAt": "2026-12-01",
     "photoSources": {
-      "front": "https://www.flickr.com/photos/bankofcanada/53480799578/",
-      "back": "https://www.flickr.com/photos/bankofcanada/53481066225/"
+      "front": "https://www.bankofcanada.ca/banknotes/20-polymer-note-security-features/20-polymer-note-design-elements/",
+      "back": "https://www.bankofcanada.ca/banknotes/20-polymer-note-security-features/20-polymer-note-design-elements/"
+    },
+    "previousPhotoReferences": {
+      "front": "https://live.staticflickr.com/65535/53480799578_6b03c8006e.jpg",
+      "back": "https://live.staticflickr.com/65535/53481066225_e0a37b78c5.jpg",
+      "sourcePage": "https://www.bankofcanada.ca/banknotes/using-bank-note-images/bank-notes-multimedia/",
+      "photoSources": {
+        "front": "https://www.flickr.com/photos/bankofcanada/53480799578/",
+        "back": "https://www.flickr.com/photos/bankofcanada/53481066225/"
+      }
     }
   },
   {
@@ -453,14 +511,31 @@
     "series": "Serie Frontier (diseño vigente en 2026)",
     "seriesEn": "Frontiers series (current design in 2026)",
     "photos": {
-      "front": "https://live.staticflickr.com/65535/53480843708_162117e9b0.jpg",
-      "back": "https://live.staticflickr.com/65535/53481016854_808b0dc37d.jpg",
+      "front": "https://www.bankofcanada.ca/wp-content/uploads/2015/09/50_front.png",
+      "back": "https://www.bankofcanada.ca/wp-content/uploads/2015/09/50_back.png",
       "verified": true,
       "provider": "Bank of Canada",
-      "sourcePage": "https://www.bankofcanada.ca/banknotes/using-bank-note-images/bank-notes-multimedia/",
-      "license": "Non-commercial reproduction permitted without prior permission for gallery photographs; retain accurate, unaltered images, cite 'Source: Bank of Canada', no implied endorsement",
+      "sourcePage": "https://www.bankofcanada.ca/banknotes/50-polymer-note-security-features/50-polymer-note-design-elements/",
+      "display": "individual_images",
+      "sourceType": "official_reference",
       "licenseUrl": "https://www.bankofcanada.ca/banknotes/using-bank-note-images/",
-      "requiresSpecimen": true
+      "requiresSpecimen": false,
+      "specimenInSource": true,
+      "visualReview": {
+        "date": "2026-12-01",
+        "front": "confirmed_source_image",
+        "back": "confirmed_source_image"
+      },
+      "sourceDimensions": {
+        "front": [
+          1000,
+          458
+        ],
+        "back": [
+          1000,
+          458
+        ]
+      }
     },
     "imageStatus": "curated",
     "officialPage": "https://www.bankofcanada.ca/banknotes/50-polymer-note-security-features/",
@@ -468,10 +543,19 @@
     "backDescription": "El reverso representa un rompehielos de investigación del ártico.",
     "frontDescriptionEn": "The front features William Lyon Mackenzie King.",
     "backDescriptionEn": "The reverse shows an arctic research icebreaker.",
-    "reviewedAt": "2026-11-24",
+    "reviewedAt": "2026-12-01",
     "photoSources": {
-      "front": "https://www.flickr.com/photos/bankofcanada/53480843708/",
-      "back": "https://www.flickr.com/photos/bankofcanada/53481016854/"
+      "front": "https://www.bankofcanada.ca/banknotes/50-polymer-note-security-features/50-polymer-note-design-elements/",
+      "back": "https://www.bankofcanada.ca/banknotes/50-polymer-note-security-features/50-polymer-note-design-elements/"
+    },
+    "previousPhotoReferences": {
+      "front": "https://live.staticflickr.com/65535/53480843708_162117e9b0.jpg",
+      "back": "https://live.staticflickr.com/65535/53481016854_808b0dc37d.jpg",
+      "sourcePage": "https://www.bankofcanada.ca/banknotes/using-bank-note-images/bank-notes-multimedia/",
+      "photoSources": {
+        "front": "https://www.flickr.com/photos/bankofcanada/53480843708/",
+        "back": "https://www.flickr.com/photos/bankofcanada/53481016854/"
+      }
     }
   },
   {
@@ -481,14 +565,31 @@
     "series": "Serie Frontier (diseño vigente en 2026)",
     "seriesEn": "Frontiers series (current design in 2026)",
     "photos": {
-      "front": "https://live.staticflickr.com/65535/53480921173_d041a0a09d.jpg",
-      "back": "https://live.staticflickr.com/65535/53481193060_c709a8084c.jpg",
+      "front": "https://www.bankofcanada.ca/wp-content/uploads/2015/09/100_front.png",
+      "back": "https://www.bankofcanada.ca/wp-content/uploads/2015/09/100_back.png",
       "verified": true,
       "provider": "Bank of Canada",
-      "sourcePage": "https://www.bankofcanada.ca/banknotes/using-bank-note-images/bank-notes-multimedia/",
-      "license": "Non-commercial reproduction permitted without prior permission for gallery photographs; retain accurate, unaltered images, cite 'Source: Bank of Canada', no implied endorsement",
+      "sourcePage": "https://www.bankofcanada.ca/banknotes/100-polymer-note-security-features/100-polymer-note-design-elements/",
+      "display": "individual_images",
+      "sourceType": "official_reference",
       "licenseUrl": "https://www.bankofcanada.ca/banknotes/using-bank-note-images/",
-      "requiresSpecimen": true
+      "requiresSpecimen": false,
+      "specimenInSource": true,
+      "visualReview": {
+        "date": "2026-12-01",
+        "front": "confirmed_source_image",
+        "back": "confirmed_source_image"
+      },
+      "sourceDimensions": {
+        "front": [
+          1000,
+          458
+        ],
+        "back": [
+          1000,
+          458
+        ]
+      }
     },
     "imageStatus": "curated",
     "officialPage": "https://www.bankofcanada.ca/banknotes/100-polymer-note-security-features/",
@@ -496,10 +597,19 @@
     "backDescription": "El reverso representa innovaciones en investigación médica.",
     "frontDescriptionEn": "The front features Robert Borden.",
     "backDescriptionEn": "The reverse shows medical research innovations.",
-    "reviewedAt": "2026-11-24",
+    "reviewedAt": "2026-12-01",
     "photoSources": {
-      "front": "https://www.flickr.com/photos/bankofcanada/53480921173/",
-      "back": "https://www.flickr.com/photos/bankofcanada/53481193060/"
+      "front": "https://www.bankofcanada.ca/banknotes/100-polymer-note-security-features/100-polymer-note-design-elements/",
+      "back": "https://www.bankofcanada.ca/banknotes/100-polymer-note-security-features/100-polymer-note-design-elements/"
+    },
+    "previousPhotoReferences": {
+      "front": "https://live.staticflickr.com/65535/53480921173_d041a0a09d.jpg",
+      "back": "https://live.staticflickr.com/65535/53481193060_c709a8084c.jpg",
+      "sourcePage": "https://www.bankofcanada.ca/banknotes/using-bank-note-images/bank-notes-multimedia/",
+      "photoSources": {
+        "front": "https://www.flickr.com/photos/bankofcanada/53480921173/",
+        "back": "https://www.flickr.com/photos/bankofcanada/53481193060/"
+      }
     }
   },
   {

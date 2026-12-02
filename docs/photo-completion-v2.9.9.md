@@ -1,0 +1,5 @@
+# Canada image correction v2.9.9
+
+Replaced eight image URLs (four pairs: CAD 5, 20, 50, 100) with visually inspected official Bank of Canada design-page PNG previews, 1000 × 458 pixels, with original SPECIMEN marking intact. The application previously overlaid an additional large specimen label; disabled duplicate overlay for these four marked references. CAD 10 retains the visually inspected official angled 2018 vertical design (372 × 747 pixels); no additional overlay is required for this angled presentation under the cited policy. No portraits, images, markings or original proportions are edited. Previous Flickr references retained for provenance. Source attribution remains visible in the viewer. Non-commercial educational use assumed; commercial reproduction requires permission. No Safari/browser test. Updated shared data fetch version (previously still 2.9.6) and both entry points to avoid stale JSON cache. No change in catalogue or missing-pair count.
+
+Policy: https://www.bankofcanada.ca/banknotes/using-bank-note-images/
