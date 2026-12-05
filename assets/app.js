@@ -5,7 +5,8 @@ const base=new URL("./",document.baseURI);
 const PAGE_SIZE=24,REGION_KEY="bdm-region";
 const countryRegion=["América","Europa","Asia","África","Oceanía","Todos"];
 function initialRegion(){try{const saved=localStorage.getItem(REGION_KEY);return countryRegion.includes(saved)?saved:"América";}catch{return "América";}}
-const state={countries:[],notes:[],technical:{countries:{},notes:{},portraits:{}},country:null,note:null,side:"front",region:initialRegion(),limit:PAGE_SIZE,search:"",photoOnly:false,lang:localStorage.getItem("bdm-lang")==="en"?"en":"es",imageOk:false};
+function initialLanguage(){try{return localStorage.getItem("bdm-lang")==="en"?"en":"es";}catch{return "es";}}
+const state={countries:[],notes:[],technical:{countries:{},notes:{},portraits:{}},country:null,note:null,side:"front",region:initialRegion(),limit:PAGE_SIZE,search:"",photoOnly:false,lang:initialLanguage(),imageOk:false};
 const copy={
 es:{brandSubtitle:"UN ATLAS DE PAPEL",edition:"EDICIÓN 01 · 2026",eyebrow:"UNA AVENTURA ENTRE PAÍSES Y CULTURAS",headline:"El mundo tiene<br><em>mucho que contar.</em>",heroDesc:"Cada billete guarda una historia. Descubre lugares, personajes y animales increíbles a través del dinero de otros países.",exploreNow:"Empezar a explorar",surprise:"Sorpréndeme",countries:"PAÍSES",denominations:"DENOMINACIONES",regions:"REGIONES",heroBottom:"Destinos e infinitas historias.",scrollDiscover:"DESLIZA PARA EXPLORAR",chooseDestination:"ELIGE TU DESTINO",exploreTitle:"Un mundo por descubrir<span class='accent-period'>.</span>",exploreDesc:"Elige una bandera y comienza el viaje.",indexLabel:"ÍNDICE DE PAÍSES",photosOnly:"Solo con referencias fotográficas",noResults:"No encontramos ese destino",tryAnother:"Intenta buscar otro país o moneda.",reset:"Borrar filtros",didYouKnow:"¿SABÍAS QUE...?",discoveryTitle:"Un billete puede ser una obra de arte.",discoveryDesc:"Colores, animales, arquitectura e historia: cada país cuenta lo que lo hace único.",allCountries:"Todos los países",countryCollection:"COLECCIÓN POR PAÍS",front:"Anverso",back:"Reverso",zoom:"Ampliar",pendingPhoto:"Fotografía pendiente de verificación",selectDenom:"ELIGE UNA DENOMINACIÓN",banknotesCountry:"Los billetes del país<span class='accent-period'>.</span>",selectDenomDesc:"Selecciona un valor para ver el diseño de cada billete.",selectedBanknote:"BILLETE SELECCIONADO",aCuriosity:"UNA CURIOSIDAD",officialSource:"Consultar banco central",keepExploring:"SIGUE EXPLORANDO",otherDestination:"Descubre otro destino",footerMotto:"Hecho para mentes curiosas.",footEdition:"Un atlas educativo independiente",museumViewer:"VISOR DEL MUSEO",flipNote:"Voltear billete",imageVerified:"FOTOGRAFÍA CARGADA",imagePending:"FOTOGRAFÍA PENDIENTE",failedImage:"IMAGEN NO DISPONIBLE",illustrated:"CON REFERENCIA",photoAvailable:"Referencia fotográfica registrada",photoMissing:"Estamos verificando una fotografía actual",imageSource:"Fuente de imagen",verifiedBadge:"FOTOS",frontAlt:"Anverso",backAlt:"Reverso",resultUnit:"países",noteUnit:"billetes",all:"Todos",viewOfficialImages:"VER IMÁGENES EN BANXICO ↗",officialReference:"Referencia oficial disponible",storyHeading:"EL DETALLE DEL BILLETE",officialPhoto:"Ver billete en Banco de México",officialBank:"Ver billete en el banco central",viewOfficialBankImages:"VER IMÁGENES OFICIALES ↗"},
 en:{brandSubtitle:"A PAPER ATLAS",edition:"EDITION 01 · 2026",eyebrow:"A JOURNEY ACROSS COUNTRIES AND CULTURES",headline:"The world has<br><em>so much to tell.</em>",heroDesc:"Every banknote tells a story. Explore incredible places, people and animals through the money of other countries.",exploreNow:"Start exploring",surprise:"Surprise me",countries:"COUNTRIES",denominations:"DENOMINATIONS",regions:"REGIONS",heroBottom:"Destinations and endless stories.",scrollDiscover:"SCROLL TO DISCOVER",chooseDestination:"PICK A DESTINATION",exploreTitle:"A world to discover<span class='accent-period'>.</span>",exploreDesc:"Choose a flag and start your journey.",indexLabel:"COUNTRY INDEX",photosOnly:"Only with photo references",noResults:"No destinations found",tryAnother:"Try another country or currency.",reset:"Clear filters",didYouKnow:"DID YOU KNOW?",discoveryTitle:"A banknote can be a work of art.",discoveryDesc:"Colors, animals, architecture and history: every country has a story.",allCountries:"All countries",countryCollection:"COUNTRY COLLECTION",front:"Front",back:"Back",zoom:"Zoom",pendingPhoto:"Photo awaiting verification",selectDenom:"CHOOSE A DENOMINATION",banknotesCountry:"The country's banknotes<span class='accent-period'>.</span>",selectDenomDesc:"Choose a value to see the design of each note.",selectedBanknote:"SELECTED BANKNOTE",aCuriosity:"FUN FACT",officialSource:"Visit central bank",keepExploring:"KEEP EXPLORING",otherDestination:"Discover another country",footerMotto:"Made for curious minds.",footEdition:"An independent educational atlas",museumViewer:"MUSEUM VIEWER",flipNote:"Flip banknote",imageVerified:"PHOTO LOADED",imagePending:"PHOTO PENDING",failedImage:"IMAGE NOT AVAILABLE",illustrated:"WITH REFERENCES",photoAvailable:"Photo reference recorded",photoMissing:"We are verifying a current image",imageSource:"Image source",verifiedBadge:"PHOTOS",frontAlt:"Front",backAlt:"Back",resultUnit:"countries",noteUnit:"notes",all:"All",viewOfficialImages:"SEE IMAGES AT BANXICO ↗",officialReference:"Official reference available",storyHeading:"THE STORY ON THIS NOTE",officialPhoto:"View at Banco de México",officialBank:"View at the central bank",viewOfficialBankImages:"VIEW OFFICIAL IMAGES ↗"}
@@ -14,7 +15,7 @@ const tr=k=>copy[state.lang][k]||k;
 const name=c=>state.lang==="en"?c.nameEn:c.name;
 const currency=c=>state.lang==="en"?c.currencyNameEn:c.currencyName;
 const noteFor=(countryId,value)=>state.notes.find(n=>n.countryId===countryId&&Number(n.value)===Number(value));
-const hasPictures=id=>state.notes.some(n=>n.countryId===id&&n.photos?.front&&n.photos?.back);
+const hasPictures=id=>state.notes.some(n=>n.countryId===id&&n.photos?.front&&n.photos?.back&&(n.sharedCurrency!=="XOF"||n.nationalCodeMatch));
 const {fileUrl,load:loadPhoto,data:loadCatalog,prefetch,batchCancel}=window.BDMImages;
 const coverJobs=new Set();
 function cancelCovers(){gridGeneration++;batchCancel(()=>{for(const cancel of coverJobs)cancel();coverJobs.clear();});}
@@ -52,7 +53,7 @@ function enhanceCardPhotos(){
   host.dataset.coverStarted="true";host.dataset.coverState="loading";
   const featured=state.notes.find(x=>x.id===host.dataset.photoId);if(!featured)return;
   const notes=[featured,...state.notes.filter(n=>n.countryId===featured.countryId&&n.id!==featured.id&&n.photos?.front)];
-  const options=notes.flatMap(n=>[{url:n.photos.front,crop:n.photos.crop?.front},...(n.photos.thumbnailAlternative?.url?[{url:n.photos.thumbnailAlternative.url,crop:null}]:[])]);
+  const options=notes.flatMap(n=>[{url:n.photos?.front,crop:n.photos?.crop?.front},...(n.photos?.thumbnailAlternative?.url?[{url:n.photos.thumbnailAlternative.url,crop:null}]:[])]);
   const seen=new Set(),unique=options.filter(o=>o.url&&!seen.has(o.url)&&seen.add(o.url));
   const domain=o=>{try{return new URL(fileUrl(o.url)).hostname;}catch{return "";}};
   const hosts=new Set(),first=[],rest=[];for(const o of unique){const d=domain(o);if(hosts.has(d))rest.push(o);else{hosts.add(d);first.push(o);}}
@@ -80,7 +81,7 @@ const query=filterText(state.search.trim());
 if(!query&&state.region!=="Todos"&&state.region!==c.region)return false;
 if(state.photoOnly&&!hasPictures(c.id))return false;
 if(!query)return true;
-return filterText([c.name,c.nameEn,c.currency,c.currencyName,c.currencyNameEn,c.region].join(" ")).includes(query);
+return filterText([c.name,c.nameEn,c.currency,c.currencyName,c.currencyNameEn,c.region,regionEn[c.region]].join(" ")).includes(query);
 });
 function translate(){
 document.documentElement.lang=state.lang;
@@ -250,7 +251,7 @@ function showDialogImage(){
 function zoom(){if(!state.note?.photos||!state.imageOk)return;showDialogImage();if(!$("image-dialog").open)$("image-dialog").showModal();}
 function randomCountry(){const pool=state.countries;const pick=pool[Math.floor(Math.random()*pool.length)];if(pick)location.hash=`#/${pick.id}`;}
 function bind(){
-$("language-button").addEventListener("click",()=>{state.lang=state.lang==="es"?"en":"es";localStorage.setItem("bdm-lang",state.lang);translate();});
+$("language-button").addEventListener("click",()=>{state.lang=state.lang==="es"?"en":"es";try{localStorage.setItem("bdm-lang",state.lang);}catch{}translate();});
 $("country-search").addEventListener("input",e=>{state.search=e.target.value;resetLimit();renderFilters();renderGrid();});
 $("country-search").addEventListener("keydown",e=>{if(e.key==="Enter"){const list=listCountries();if(list.length===1)location.hash=`#/${list[0].id}`;}});
 $("verified-only").addEventListener("change",e=>{state.photoOnly=e.target.checked;resetLimit();renderGrid();});
